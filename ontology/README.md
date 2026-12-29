@@ -2,7 +2,7 @@
 
 An OWL 2 ontology for describing photovoltaic (PV) systems at the level of
 circuit topology, physical layout, and component product data.
-Derived from the [PV-Collada 2.0 XML Schema](http://www.example.com/pvcollada)
+Derived from the [PV-Collada 2.0 XML Schema](https://github.com/pvlib/pvcollada)
 and formally aligned with [MDS-Onto](https://cwrusdle.bitbucket.io/mds/)
 (Materials Data Science Ontology).
 

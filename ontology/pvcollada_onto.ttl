@@ -39,6 +39,8 @@
 @prefix qudt: <http://qudt.org/schema/qudt/> .
 @prefix unit: <http://qudt.org/vocab/unit/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix vann: <http://purl.org/vocab/vann/> .
 @prefix cco:  <http://www.ontologyrepository.com/CommonCoreOntologies/> .
 
 
@@ -55,7 +57,17 @@
         """OWL 2 ontology derived from the PV-Collada 2.0 XSD schema. Provides vocabulary for PV system circuit topology, physical layout geometry, and component product data, within the MDS-Onto builtenv domain."""@en ;
     skos:scopeNote
         """Covers three interlocking layers: (1) a product library of typed PV components (modules, inverters, cables, etc.); (2) a circuit topology describing how those components are wired together; and (3) a physical 3-D layout associating circuit positions with geometric rack instances. ModuleLayout is the cross-domain bridge between layers 2 and 3."""@en ;
-    rdfs:seeAlso <http://www.example.com/pvcollada> ;
+    dcterms:title "PV-Collada Ontology"@en ;
+    dcterms:description "Vocabulary for photovoltaic system circuits, physical layout and component product data, derived from the PV-Collada 2.0 XML schema."@en ;
+    dcterms:creator <https://thompsonaxiomata.com/about#brent-thompson> ;
+    dcterms:created "2026-05-14"^^xsd:date ;
+    dcterms:modified "2026-12-29"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dcterms:source <https://github.com/pvlib/pvcollada> ;
+    owl:versionInfo "0.1.0" ;
+    vann:preferredNamespacePrefix "pvc" ;
+    vann:preferredNamespaceUri "https://w3id.org/pvcollada/" ;
+    rdfs:seeAlso <https://github.com/pvlib/pvcollada> ;
     cco:ont00001754 "https://github.com/ucf-photovoltaics/pv-ontology"^^xsd:anyURI .
 
 
@@ -1708,3 +1720,7 @@ pvc:rackColumn
 ###############################################################################
 #  E N D   O F   F I L E
 ###############################################################################
+
+<https://thompsonaxiomata.com/about#brent-thompson>
+    a <http://xmlns.com/foaf/0.1/Person> ;
+    <http://xmlns.com/foaf/0.1/name> "Brent Alexander Thompson" .
