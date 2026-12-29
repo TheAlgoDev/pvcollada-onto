@@ -3,5 +3,10 @@
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix : <> .
 <https://w3id.org/pvcollada/0.1.0> a prov:Entity;
+	 dc:title "PV-Collada Ontology";
+	 prov:wasAttributedTo <https://thompsonaxiomata.com/about#brent-thompson>;
+	 dc:creator <https://thompsonaxiomata.com/about#brent-thompson>;
 	 prov:wasAttributedTo <https://github.com/dgarijo/Widoco/>,<http://www.essepuntato.it/lode/>;
+	 prov:specializationOf <https://w3id.org/pvcollada/>;
+	 prov:wasGeneratedAt "2026-12-29";
 .

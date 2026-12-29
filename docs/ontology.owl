@@ -6,16 +6,29 @@
      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
      xmlns:xml="http://www.w3.org/XML/1998/namespace"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:foaf="http://xmlns.com/foaf/0.1/"
      xmlns:qudt="http://qudt.org/schema/qudt/"
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+     xmlns:vann="http://purl.org/vocab/vann/"
+     xmlns:terms="http://purl.org/dc/terms/"
      xmlns:CommonCoreOntologies="http://www.ontologyrepository.com/CommonCoreOntologies/">
     <owl:Ontology rdf:about="https://w3id.org/pvcollada/">
         <owl:versionIRI rdf:resource="https://w3id.org/pvcollada/0.1.0"/>
         <owl:imports rdf:resource="https://cwrusdle.bitbucket.io/mds/"/>
+        <terms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-05-14</terms:created>
+        <terms:creator rdf:resource="https://thompsonaxiomata.com/about#brent-thompson"/>
+        <terms:description xml:lang="en">Vocabulary for photovoltaic system circuits, physical layout and component product data, derived from the PV-Collada 2.0 XML schema.</terms:description>
+        <terms:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/"/>
+        <terms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-29</terms:modified>
+        <terms:source rdf:resource="https://github.com/pvlib/pvcollada"/>
+        <terms:title xml:lang="en">PV-Collada Ontology</terms:title>
+        <vann:preferredNamespacePrefix>pvc</vann:preferredNamespacePrefix>
+        <vann:preferredNamespaceUri>https://w3id.org/pvcollada/</vann:preferredNamespaceUri>
         <CommonCoreOntologies:ont00001754 rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://github.com/ucf-photovoltaics/pv-ontology</CommonCoreOntologies:ont00001754>
         <rdfs:label xml:lang="en">PV-Collada Ontology</rdfs:label>
-        <rdfs:seeAlso rdf:resource="http://www.example.com/pvcollada"/>
+        <rdfs:seeAlso rdf:resource="https://github.com/pvlib/pvcollada"/>
+        <owl:versionInfo>0.1.0</owl:versionInfo>
         <skos:definition xml:lang="en">OWL 2 ontology derived from the PV-Collada 2.0 XSD schema. Provides vocabulary for PV system circuit topology, physical layout geometry, and component product data, within the MDS-Onto builtenv domain.</skos:definition>
         <skos:scopeNote xml:lang="en">Covers three interlocking layers: (1) a product library of typed PV components (modules, inverters, cables, etc.); (2) a circuit topology describing how those components are wired together; and (3) a physical 3-D layout associating circuit positions with geometric rack instances. ModuleLayout is the cross-domain bridge between layers 2 and 3.</skos:scopeNote>
     </owl:Ontology>
@@ -31,6 +44,69 @@
      -->
 
 
+    
+
+
+    <!-- http://purl.org/dc/terms/created -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/created"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/creator -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/creator"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/description -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/description"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/modified -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/modified"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/source -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/source"/>
+    
+
+
+    <!-- http://purl.org/dc/terms/title -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/title"/>
+    
+
+
+    <!-- http://purl.org/vocab/vann/preferredNamespacePrefix -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespacePrefix"/>
+    
+
+
+    <!-- http://purl.org/vocab/vann/preferredNamespaceUri -->
+
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri"/>
     
 
 
@@ -83,6 +159,13 @@
     
 
 
+    <!-- http://xmlns.com/foaf/0.1/name -->
+
+
+    <owl:AnnotationProperty rdf:about="http://xmlns.com/foaf/0.1/name"/>
+    
+
+
     <!-- https://cwrusdle.bitbucket.io/mds/hasDomain -->
 
 
@@ -101,6 +184,25 @@
 
 
     <owl:AnnotationProperty rdf:about="https://cwrusdle.bitbucket.io/mds/hasSubDomain"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://www.w3.org/2001/XMLSchema#date -->
+
+
+    <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date"/>
     
 
 
@@ -1624,6 +1726,13 @@
     
 
 
+    <!-- http://xmlns.com/foaf/0.1/Person -->
+
+
+    <owl:Class rdf:about="http://xmlns.com/foaf/0.1/Person"/>
+    
+
+
     <!-- https://cwrusdle.bitbucket.io/mds/Inverter -->
 
 
@@ -2525,6 +2634,16 @@
      -->
 
 
+    
+
+
+    <!-- https://thompsonaxiomata.com/about#brent-thompson -->
+
+
+    <owl:NamedIndividual rdf:about="https://thompsonaxiomata.com/about#brent-thompson">
+        <rdf:type rdf:resource="http://xmlns.com/foaf/0.1/Person"/>
+        <foaf:name>Brent Alexander Thompson</foaf:name>
+    </owl:NamedIndividual>
     
 
 

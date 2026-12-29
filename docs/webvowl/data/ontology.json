@@ -1,17 +1,96 @@
 {
-  "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
+  "_comment" : "Created with OWL2VOWL (version 1.1.0), http://vowl.visualdataweb.org",
   "header" : {
     "languages" : [ "en", "undefined" ],
-    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/2001/XMLSchema", "https://cwrusdle.bitbucket.io/mds", "https://w3id.org/pvcollada" ],
+    "baseIris" : [ "http://www.w3.org/1999/02/22-rdf-syntax-ns", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/2001/XMLSchema", "http://xmlns.com/foaf/0.1", "https://cwrusdle.bitbucket.io/mds", "https://w3id.org/pvcollada" ],
+    "prefixList" : {
+      "owl" : "http://www.w3.org/2002/07/owl#",
+      "vann" : "http://purl.org/vocab/vann/",
+      "cco" : "http://www.ontologyrepository.com/CommonCoreOntologies/",
+      "dcterms" : "http://purl.org/dc/terms/",
+      "pvc" : "https://w3id.org/pvcollada/",
+      "xsd" : "http://www.w3.org/2001/XMLSchema#",
+      "qudt" : "http://qudt.org/schema/qudt/",
+      "mds" : "https://cwrusdle.bitbucket.io/mds/",
+      "prov" : "http://www.w3.org/ns/prov#",
+      "rdfs" : "http://www.w3.org/2000/01/rdf-schema#",
+      "unit" : "http://qudt.org/vocab/unit/",
+      "rdf" : "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "skos" : "http://www.w3.org/2004/02/skos/core#",
+      "" : "https://w3id.org/pvcollada/",
+      "xml" : "http://www.w3.org/XML/1998/namespace"
+    },
+    "title" : {
+      "en" : "PV-Collada Ontology"
+    },
     "iri" : "https://w3id.org/pvcollada/",
+    "version" : "0.1.0",
+    "author" : [ "https://thompsonaxiomata.com/about#brent-thompson" ],
+    "description" : {
+      "en" : "Vocabulary for photovoltaic system circuits, physical layout and component product data, derived from the PV-Collada 2.0 XML schema."
+    },
     "labels" : {
       "en" : "PV-Collada Ontology"
     },
     "other" : {
+      "creator" : [ {
+        "identifier" : "creator",
+        "language" : "undefined",
+        "value" : "https://thompsonaxiomata.com/about#brent-thompson",
+        "type" : "iri"
+      } ],
+      "created" : [ {
+        "identifier" : "created",
+        "language" : "undefined",
+        "value" : "2026-05-14",
+        "type" : "label"
+      } ],
+      "versionInfo" : [ {
+        "identifier" : "versionInfo",
+        "language" : "undefined",
+        "value" : "0.1.0",
+        "type" : "label"
+      } ],
+      "source" : [ {
+        "identifier" : "source",
+        "language" : "undefined",
+        "value" : "https://github.com/pvlib/pvcollada",
+        "type" : "iri"
+      } ],
+      "title" : [ {
+        "identifier" : "title",
+        "language" : "en",
+        "value" : "PV-Collada Ontology",
+        "type" : "label"
+      } ],
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://github.com/pvlib/pvcollada",
+        "type" : "iri"
+      } ],
+      "license" : [ {
+        "identifier" : "license",
+        "language" : "undefined",
+        "value" : "https://creativecommons.org/licenses/by-sa/4.0/",
+        "type" : "iri"
+      } ],
+      "preferredNamespacePrefix" : [ {
+        "identifier" : "preferredNamespacePrefix",
+        "language" : "undefined",
+        "value" : "pvc",
+        "type" : "label"
+      } ],
       "ont00001754" : [ {
         "identifier" : "ont00001754",
         "language" : "undefined",
         "value" : "https://github.com/ucf-photovoltaics/pv-ontology",
+        "type" : "label"
+      } ],
+      "modified" : [ {
+        "identifier" : "modified",
+        "language" : "undefined",
+        "value" : "2026-12-29",
         "type" : "label"
       } ],
       "definition" : [ {
@@ -20,11 +99,11 @@
         "value" : "OWL 2 ontology derived from the PV-Collada 2.0 XSD schema. Provides vocabulary for PV system circuit topology, physical layout geometry, and component product data, within the MDS-Onto builtenv domain.",
         "type" : "label"
       } ],
-      "seeAlso" : [ {
-        "identifier" : "seeAlso",
+      "preferredNamespaceUri" : [ {
+        "identifier" : "preferredNamespaceUri",
         "language" : "undefined",
-        "value" : "http://www.example.com/pvcollada",
-        "type" : "iri"
+        "value" : "https://w3id.org/pvcollada/",
+        "type" : "label"
       } ],
       "scopeNote" : [ {
         "identifier" : "scopeNote",
@@ -36,16 +115,16 @@
   },
   "namespace" : [ ],
   "class" : [ {
-    "id" : "1",
+    "id" : "5",
     "type" : "owl:Class"
   }, {
-    "id" : "37",
+    "id" : "38",
     "type" : "owl:Class"
   }, {
-    "id" : "42",
+    "id" : "12",
     "type" : "owl:Class"
   }, {
-    "id" : "14",
+    "id" : "41",
     "type" : "owl:Class"
   }, {
     "id" : "68",
@@ -57,13 +136,13 @@
     "id" : "88",
     "type" : "owl:Class"
   }, {
-    "id" : "47",
+    "id" : "1",
     "type" : "owl:Class"
   }, {
-    "id" : "11",
+    "id" : "10",
     "type" : "owl:Class"
   }, {
-    "id" : "25",
+    "id" : "26",
     "type" : "owl:Class"
   }, {
     "id" : "127",
@@ -72,34 +151,34 @@
     "id" : "124",
     "type" : "owl:Class"
   }, {
-    "id" : "32",
+    "id" : "33",
     "type" : "owl:Class"
   }, {
-    "id" : "62",
+    "id" : "64",
     "type" : "owl:Class"
   }, {
     "id" : "130",
     "type" : "owl:Class"
   }, {
-    "id" : "27",
+    "id" : "28",
     "type" : "owl:Class"
   }, {
     "id" : "146",
     "type" : "owl:Class"
   }, {
-    "id" : "21",
+    "id" : "20",
     "type" : "owl:Class"
   }, {
-    "id" : "15",
+    "id" : "13",
     "type" : "owl:Class"
   }, {
     "id" : "161",
     "type" : "owl:Class"
   }, {
-    "id" : "39",
+    "id" : "40",
     "type" : "owl:Class"
   }, {
-    "id" : "8",
+    "id" : "6",
     "type" : "owl:Class"
   }, {
     "id" : "195",
@@ -108,43 +187,31 @@
     "id" : "121",
     "type" : "owl:Class"
   }, {
-    "id" : "6",
+    "id" : "15",
     "type" : "owl:Class"
   }, {
     "id" : "67",
     "type" : "owl:Class"
   }, {
-    "id" : "205",
+    "id" : "94",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "17",
+    "id" : "18",
     "type" : "owl:Class"
   }, {
-    "id" : "19",
+    "id" : "22",
     "type" : "owl:Class"
   }, {
-    "id" : "44",
+    "id" : "214",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "204",
+    "id" : "217",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "181",
     "type" : "owl:Class"
   }, {
-    "id" : "105",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "36",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "165",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "189",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "218",
+    "id" : "138",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "219",
@@ -153,13 +220,25 @@
     "id" : "220",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "221",
+    "id" : "157",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "79",
+    "id" : "149",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "74",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "105",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "172",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "77",
     "type" : "owl:Class"
   }, {
-    "id" : "23",
+    "id" : "24",
     "type" : "owl:Class"
   }, {
     "id" : "2",
@@ -168,38 +247,38 @@
     "id" : "167",
     "type" : "owl:Class"
   }, {
+    "id" : "223",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "226",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "102",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "136",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "132",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "140",
+    "type" : "owl:Class"
+  }, {
     "id" : "227",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "228",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "72",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "109",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "96",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "140",
-    "type" : "owl:Class"
-  }, {
-    "id" : "229",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "107",
-    "type" : "rdfs:Datatype"
-  }, {
     "id" : "186",
     "type" : "owl:Class"
   }, {
-    "id" : "53",
+    "id" : "191",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "113",
-    "type" : "rdfs:Datatype"
+    "id" : "229",
+    "type" : "owl:Class"
   }, {
     "id" : "230",
     "type" : "rdfs:Datatype"
@@ -207,19 +286,22 @@
     "id" : "117",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "86",
-    "type" : "owl:Class"
-  }, {
-    "id" : "29",
-    "type" : "owl:Class"
-  }, {
-    "id" : "177",
-    "type" : "rdfs:Datatype"
-  }, {
     "id" : "231",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "33",
+    "id" : "86",
+    "type" : "owl:Class"
+  }, {
+    "id" : "30",
+    "type" : "owl:Class"
+  }, {
+    "id" : "159",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "232",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "34",
     "type" : "owl:Class"
   }, {
     "id" : "70",
@@ -228,199 +310,199 @@
     "id" : "49",
     "type" : "owl:Class"
   }, {
-    "id" : "64",
+    "id" : "62",
     "type" : "owl:Class"
   }, {
-    "id" : "138",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "238",
+    "id" : "115",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "163",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "193",
+    "id" : "165",
     "type" : "rdfs:Datatype"
-  }, {
-    "id" : "77",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "35",
-    "type" : "owl:Class"
   }, {
     "id" : "239",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "241",
+    "id" : "240",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "243",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "102",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "198",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "248",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "115",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "216",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "60",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "251",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "252",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "207",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "172",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "254",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "7",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "155",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "74",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "51",
+    "id" : "36",
     "type" : "owl:Class"
   }, {
-    "id" : "99",
+    "id" : "204",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "242",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "43",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "53",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "213",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "45",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "109",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "107",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "211",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "134",
     "type" : "rdfs:Datatype"
   }, {
+    "id" : "126",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "207",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "252",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "255",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "113",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "209",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "153",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "51",
+    "type" : "owl:Class"
+  }, {
+    "id" : "258",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "216",
+    "type" : "rdfs:Datatype"
+  }, {
     "id" : "98",
     "type" : "owl:Class"
   }, {
-    "id" : "13",
+    "id" : "11",
     "type" : "owl:Class"
   }, {
-    "id" : "119",
-    "type" : "rdfs:Datatype"
-  }, {
     "id" : "129",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "214",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "111",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "256",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "261",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "237",
+    "id" : "90",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "234",
+    "id" : "31",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "258",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "264",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "10",
-    "type" : "owl:Class"
-  }, {
-    "id" : "12",
-    "type" : "owl:Class"
-  }, {
-    "id" : "199",
-    "type" : "owl:Class"
-  }, {
-    "id" : "263",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "270",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "212",
+    "id" : "155",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "92",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "132",
+    "id" : "198",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "90",
+    "id" : "262",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "273",
+    "id" : "254",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "145",
-    "type" : "owl:Class"
-  }, {
-    "id" : "41",
+    "id" : "265",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "159",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "84",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "94",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "285",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "179",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "266",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "210",
-    "type" : "rdfs:Datatype"
-  }, {
-    "id" : "81",
+    "id" : "8",
     "type" : "owl:Class"
   }, {
     "id" : "9",
     "type" : "owl:Class"
   }, {
+    "id" : "199",
+    "type" : "owl:Class"
+  }, {
+    "id" : "251",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "119",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "79",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "177",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "237",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "235",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "84",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "145",
+    "type" : "owl:Class"
+  }, {
+    "id" : "282",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "189",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "72",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "193",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "284",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "60",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "264",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "111",
+    "type" : "rdfs:Datatype"
+  }, {
+    "id" : "81",
+    "type" : "owl:Class"
+  }, {
+    "id" : "7",
+    "type" : "owl:Class"
+  }, {
     "id" : "55",
     "type" : "owl:Class"
   }, {
-    "id" : "57",
+    "id" : "58",
     "type" : "owl:Class"
   }, {
-    "id" : "136",
+    "id" : "247",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "30",
+    "id" : "279",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "148",
+    "id" : "302",
     "type" : "rdfs:Datatype"
   }, {
     "id" : "260",
@@ -429,25 +511,25 @@
     "id" : "104",
     "type" : "owl:Thing"
   }, {
-    "id" : "153",
+    "id" : "99",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "126",
+    "id" : "16",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "224",
+    "id" : "179",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "191",
+    "id" : "287",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "296",
+    "id" : "37",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "272",
+    "id" : "96",
     "type" : "rdfs:Datatype"
   }, {
-    "id" : "157",
+    "id" : "301",
     "type" : "rdfs:Datatype"
   } ],
   "classAttribute" : [ {
@@ -484,8 +566,8 @@
       "IRI-based" : "PVComponent",
       "en" : "PV Component"
     },
-    "subClasses" : [ "8", "9", "10", "11", "12", "13", "14", "15" ],
-    "id" : "1",
+    "subClasses" : [ "6", "7", "8", "9", "10", "11", "12", "13" ],
+    "id" : "5",
     "superClasses" : [ "2" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/CellMaterial",
@@ -582,23 +664,65 @@
         "en" : "amorphous silicon"
       }
     } ],
-    "id" : "37",
+    "id" : "38",
     "superClasses" : [ "2" ]
+  }, {
+    "iri" : "https://w3id.org/pvcollada/ACCombiner",
+    "baseIri" : "https://w3id.org/pvcollada",
+    "instances" : 0,
+    "annotations" : {
+      "hasDomain" : [ {
+        "identifier" : "hasDomain",
+        "language" : "undefined",
+        "value" : "builtenv",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Product-level specification for an AC inverter combiner panel.",
+        "type" : "label"
+      } ],
+      "hasStudyStage" : [ {
+        "identifier" : "hasStudyStage",
+        "language" : "undefined",
+        "value" : "Characterization",
+        "type" : "label"
+      } ],
+      "hasSubDomain" : [ {
+        "identifier" : "hasSubDomain",
+        "language" : "undefined",
+        "value" : "pvcollada",
+        "type" : "label"
+      } ],
+      "scopeNote" : [ {
+        "identifier" : "scopeNote",
+        "language" : "en",
+        "value" : "Corresponds to combiner_ac_type_object.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "ACCombiner",
+      "en" : "AC Combiner Product"
+    },
+    "id" : "12",
+    "superClasses" : [ "5" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/GapType",
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Enumeration of gap categories between racks on a tracker torque tube.",
-        "type" : "label"
-      } ],
       "hasDomain" : [ {
         "identifier" : "hasDomain",
         "language" : "undefined",
         "value" : "builtenv",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Enumeration of gap categories between racks on a tracker torque tube.",
         "type" : "label"
       } ],
       "hasSubDomain" : [ {
@@ -643,65 +767,23 @@
         "en" : "motor gap"
       }
     } ],
-    "id" : "42",
+    "id" : "41",
     "superClasses" : [ "2" ]
-  }, {
-    "iri" : "https://w3id.org/pvcollada/ACCombiner",
-    "baseIri" : "https://w3id.org/pvcollada",
-    "instances" : 0,
-    "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Product-level specification for an AC inverter combiner panel.",
-        "type" : "label"
-      } ],
-      "hasDomain" : [ {
-        "identifier" : "hasDomain",
-        "language" : "undefined",
-        "value" : "builtenv",
-        "type" : "label"
-      } ],
-      "hasStudyStage" : [ {
-        "identifier" : "hasStudyStage",
-        "language" : "undefined",
-        "value" : "Characterization",
-        "type" : "label"
-      } ],
-      "scopeNote" : [ {
-        "identifier" : "scopeNote",
-        "language" : "en",
-        "value" : "Corresponds to combiner_ac_type_object.",
-        "type" : "label"
-      } ],
-      "hasSubDomain" : [ {
-        "identifier" : "hasSubDomain",
-        "language" : "undefined",
-        "value" : "pvcollada",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "ACCombiner",
-      "en" : "AC Combiner Product"
-    },
-    "id" : "14",
-    "superClasses" : [ "1" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/TrackerRack",
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "A rack mounted on a solar tracker; requires tracker_azimuth, and must not carry fixed-tilt geometry fields.",
-        "type" : "label"
-      } ],
       "hasDomain" : [ {
         "identifier" : "hasDomain",
         "language" : "undefined",
         "value" : "builtenv",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "A rack mounted on a solar tracker; requires tracker_azimuth, and must not carry fixed-tilt geometry fields.",
         "type" : "label"
       } ],
       "hasSubDomain" : [ {
@@ -716,22 +798,22 @@
       "en" : "Tracker Rack"
     },
     "id" : "68",
-    "superClasses" : [ "6" ]
+    "superClasses" : [ "15" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/DriveType",
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "hasDomain" : [ {
-        "identifier" : "hasDomain",
-        "language" : "undefined",
-        "value" : "builtenv",
-        "type" : "label"
-      } ],
       "definition" : [ {
         "identifier" : "definition",
         "language" : "en",
         "value" : "Enumeration of drive coupling configurations for single-axis trackers.",
+        "type" : "label"
+      } ],
+      "hasDomain" : [ {
+        "identifier" : "hasDomain",
+        "language" : "undefined",
+        "value" : "builtenv",
         "type" : "label"
       } ],
       "hasSubDomain" : [ {
@@ -813,7 +895,7 @@
       "en" : "Circuit"
     },
     "id" : "88",
-    "superClasses" : [ "19" ]
+    "superClasses" : [ "22" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/ModuleType",
     "baseIri" : "https://w3id.org/pvcollada",
@@ -903,23 +985,23 @@
         "en" : "shingle module"
       }
     } ],
-    "id" : "47",
+    "id" : "1",
     "superClasses" : [ "2" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/DCCombiner",
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Product-level specification for a DC string combiner box.",
-        "type" : "label"
-      } ],
       "hasDomain" : [ {
         "identifier" : "hasDomain",
         "language" : "undefined",
         "value" : "builtenv",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Product-level specification for a DC string combiner box.",
         "type" : "label"
       } ],
       "hasStudyStage" : [ {
@@ -945,23 +1027,23 @@
       "IRI-based" : "DCCombiner",
       "en" : "DC Combiner Product"
     },
-    "id" : "11",
-    "superClasses" : [ "1" ]
+    "id" : "10",
+    "superClasses" : [ "5" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/PowerType",
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Enumeration of electrical power type (AC or DC) for cables.",
-        "type" : "label"
-      } ],
       "hasDomain" : [ {
         "identifier" : "hasDomain",
         "language" : "undefined",
         "value" : "builtenv",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Enumeration of electrical power type (AC or DC) for cables.",
         "type" : "label"
       } ],
       "hasSubDomain" : [ {
@@ -1006,7 +1088,7 @@
         "en" : "direct current"
       }
     } ],
-    "id" : "25",
+    "id" : "26",
     "superClasses" : [ "2" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/EfficiencyStandardType",
@@ -1074,16 +1156,16 @@
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "hasDomain" : [ {
-        "identifier" : "hasDomain",
-        "language" : "undefined",
-        "value" : "builtenv",
-        "type" : "label"
-      } ],
       "definition" : [ {
         "identifier" : "definition",
         "language" : "en",
         "value" : "Enumeration of post installation inclination modes.",
+        "type" : "label"
+      } ],
+      "hasDomain" : [ {
+        "identifier" : "hasDomain",
+        "language" : "undefined",
+        "value" : "builtenv",
         "type" : "label"
       } ],
       "hasSubDomain" : [ {
@@ -1135,16 +1217,16 @@
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "An instance of an inverter in the electrical circuit, referencing a product inverter specification and containing MPPT inputs.",
-        "type" : "label"
-      } ],
       "hasDomain" : [ {
         "identifier" : "hasDomain",
         "language" : "undefined",
         "value" : "builtenv",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "An instance of an inverter in the electrical circuit, referencing a product inverter specification and containing MPPT inputs.",
         "type" : "label"
       } ],
       "hasStudyStage" : [ {
@@ -1164,23 +1246,23 @@
       "IRI-based" : "InverterInstance",
       "en" : "Inverter Instance"
     },
-    "id" : "32",
-    "superClasses" : [ "19" ]
+    "id" : "33",
+    "superClasses" : [ "22" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/CableTo",
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "hasDomain" : [ {
-        "identifier" : "hasDomain",
-        "language" : "undefined",
-        "value" : "builtenv",
-        "type" : "label"
-      } ],
       "definition" : [ {
         "identifier" : "definition",
         "language" : "en",
         "value" : "A directed cable connection from a circuit instance to its electrical parent, carrying a reference to the cable product and the installed length.",
+        "type" : "label"
+      } ],
+      "hasDomain" : [ {
+        "identifier" : "hasDomain",
+        "language" : "undefined",
+        "value" : "builtenv",
         "type" : "label"
       } ],
       "hasStudyStage" : [ {
@@ -1200,8 +1282,8 @@
       "IRI-based" : "CableTo",
       "en" : "Cable To"
     },
-    "id" : "62",
-    "superClasses" : [ "19" ]
+    "id" : "64",
+    "superClasses" : [ "22" ]
   }, {
     "iri" : "https://cwrusdle.bitbucket.io/mds/Inverter",
     "baseIri" : "https://cwrusdle.bitbucket.io/mds",
@@ -1209,7 +1291,7 @@
     "label" : {
       "IRI-based" : "Inverter"
     },
-    "subClasses" : [ "10" ],
+    "subClasses" : [ "8" ],
     "attributes" : [ "external" ],
     "id" : "130"
   }, {
@@ -1271,7 +1353,7 @@
         "en" : "fixed table"
       }
     } ],
-    "id" : "27",
+    "id" : "28",
     "superClasses" : [ "2" ]
   }, {
     "iri" : "https://cwrusdle.bitbucket.io/mds/PhotovoltaicSite",
@@ -1280,7 +1362,7 @@
     "label" : {
       "IRI-based" : "PhotovoltaicSite"
     },
-    "subClasses" : [ "35" ],
+    "subClasses" : [ "36" ],
     "attributes" : [ "external" ],
     "id" : "146"
   }, {
@@ -1342,23 +1424,23 @@
         "en" : "single axis tracker"
       }
     } ],
-    "id" : "21",
+    "id" : "20",
     "superClasses" : [ "2" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/Transformer",
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Product-level specification for an AC step-up or isolation transformer, including rated power, voltage ratio, efficiency, and loss parameters.",
-        "type" : "label"
-      } ],
       "hasDomain" : [ {
         "identifier" : "hasDomain",
         "language" : "undefined",
         "value" : "builtenv",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Product-level specification for an AC step-up or isolation transformer, including rated power, voltage ratio, efficiency, and loss parameters.",
         "type" : "label"
       } ],
       "hasStudyStage" : [ {
@@ -1384,23 +1466,23 @@
       "IRI-based" : "Transformer",
       "en" : "Transformer Product"
     },
-    "id" : "15",
-    "superClasses" : [ "1" ]
+    "id" : "13",
+    "superClasses" : [ "5" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/ModuleOrientation",
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Enumeration of module mounting orientations on a rack.",
-        "type" : "label"
-      } ],
       "hasDomain" : [ {
         "identifier" : "hasDomain",
         "language" : "undefined",
         "value" : "builtenv",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Enumeration of module mounting orientations on a rack.",
         "type" : "label"
       } ],
       "hasSubDomain" : [ {
@@ -1452,16 +1534,16 @@
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Enumeration of PV inverter deployment topologies.",
-        "type" : "label"
-      } ],
       "hasDomain" : [ {
         "identifier" : "hasDomain",
         "language" : "undefined",
         "value" : "builtenv",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Enumeration of PV inverter deployment topologies.",
         "type" : "label"
       } ],
       "hasSubDomain" : [ {
@@ -1513,7 +1595,7 @@
         "en" : "string inverter"
       }
     } ],
-    "id" : "39",
+    "id" : "40",
     "superClasses" : [ "2" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/MPPTUnit",
@@ -1555,8 +1637,8 @@
       "IRI-based" : "MPPTUnit",
       "en" : "MPPT Unit Product"
     },
-    "id" : "8",
-    "superClasses" : [ "1" ]
+    "id" : "6",
+    "superClasses" : [ "5" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/PostType",
     "baseIri" : "https://w3id.org/pvcollada",
@@ -1638,16 +1720,16 @@
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "hasDomain" : [ {
-        "identifier" : "hasDomain",
-        "language" : "undefined",
-        "value" : "builtenv",
-        "type" : "label"
-      } ],
       "definition" : [ {
         "identifier" : "definition",
         "language" : "en",
         "value" : "Enumeration of cable conductor materials.",
+        "type" : "label"
+      } ],
+      "hasDomain" : [ {
+        "identifier" : "hasDomain",
+        "language" : "undefined",
+        "value" : "builtenv",
         "type" : "label"
       } ],
       "hasSubDomain" : [ {
@@ -1717,16 +1799,16 @@
         "value" : "Simulation",
         "type" : "label"
       } ],
-      "hasSubDomain" : [ {
-        "identifier" : "hasSubDomain",
-        "language" : "undefined",
-        "value" : "pvcollada",
-        "type" : "label"
-      } ],
       "scopeNote" : [ {
         "identifier" : "scopeNote",
         "language" : "en",
         "value" : "Declared as a subclass of mds:Racking. Business rule (Schematron): if rack_type = fixed_tilt then azimuth and tilt are required and tracker fields are forbidden; if rack_type = tracker then tracker_azimuth is required and fixed-tilt fields are forbidden. See pvc:FixedTiltRack and pvc:TrackerRack subclasses.",
+        "type" : "label"
+      } ],
+      "hasSubDomain" : [ {
+        "identifier" : "hasSubDomain",
+        "language" : "undefined",
+        "value" : "pvcollada",
         "type" : "label"
       } ]
     },
@@ -1735,23 +1817,23 @@
       "en" : "PV Rack"
     },
     "subClasses" : [ "199", "68" ],
-    "id" : "6",
+    "id" : "15",
     "superClasses" : [ "167", "140" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/OptimizerArray",
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "An ordered collection of power optimizer instances within a string.",
-        "type" : "label"
-      } ],
       "hasDomain" : [ {
         "identifier" : "hasDomain",
         "language" : "undefined",
         "value" : "builtenv",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "An ordered collection of power optimizer instances within a string.",
         "type" : "label"
       } ],
       "hasStudyStage" : [ {
@@ -1772,13 +1854,13 @@
       "en" : "Optimizer Array"
     },
     "id" : "67",
-    "superClasses" : [ "19" ]
+    "superClasses" : [ "22" ]
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "205",
+    "id" : "94",
     "label" : {
-      "IRI-based" : "positiveInteger"
+      "IRI-based" : "float"
     }
   }, {
     "iri" : "https://w3id.org/pvcollada/RackType",
@@ -1791,16 +1873,16 @@
         "value" : "https://cwrusdle.bitbucket.io/mds/RackingType",
         "type" : "iri"
       } ],
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Enumeration of rack mounting strategies.",
-        "type" : "label"
-      } ],
       "hasDomain" : [ {
         "identifier" : "hasDomain",
         "language" : "undefined",
         "value" : "builtenv",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Enumeration of rack mounting strategies.",
         "type" : "label"
       } ],
       "hasSubDomain" : [ {
@@ -1845,7 +1927,7 @@
         "en" : "fixed tilt"
       }
     } ],
-    "id" : "17",
+    "id" : "18",
     "superClasses" : [ "2" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/CircuitInstance",
@@ -1881,20 +1963,20 @@
       "IRI-based" : "CircuitInstance",
       "en" : "Circuit Instance"
     },
-    "subClasses" : [ "81", "86", "88", "49", "51", "55", "57", "33", "62", "64", "32", "67" ],
-    "id" : "19",
+    "subClasses" : [ "81", "86", "88", "49", "51", "55", "34", "58", "62", "64", "33", "67" ],
+    "id" : "22",
     "superClasses" : [ "2" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "44",
+    "id" : "214",
     "label" : {
       "IRI-based" : "float"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "204",
+    "id" : "217",
     "label" : {
       "IRI-based" : "float"
     }
@@ -1903,16 +1985,16 @@
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Enumeration of cross-sectional shapes for a single-axis tracker torque tube.",
-        "type" : "label"
-      } ],
       "hasDomain" : [ {
         "identifier" : "hasDomain",
         "language" : "undefined",
         "value" : "builtenv",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Enumeration of cross-sectional shapes for a single-axis tracker torque tube.",
         "type" : "label"
       } ],
       "hasSubDomain" : [ {
@@ -1927,21 +2009,6 @@
       "en" : "Torque Tube Shape"
     },
     "individuals" : [ {
-      "iri" : "https://w3id.org/pvcollada/OctagonalTube",
-      "baseIri" : "https://w3id.org/pvcollada",
-      "annotations" : {
-        "altLabel" : [ {
-          "identifier" : "altLabel",
-          "language" : "en",
-          "value" : "octogon",
-          "type" : "label"
-        } ]
-      },
-      "labels" : {
-        "IRI-based" : "OctagonalTube",
-        "en" : "octagonal torque tube"
-      }
-    }, {
       "iri" : "https://w3id.org/pvcollada/RectangularTube",
       "baseIri" : "https://w3id.org/pvcollada",
       "annotations" : {
@@ -1955,6 +2022,21 @@
       "labels" : {
         "IRI-based" : "RectangularTube",
         "en" : "rectangular torque tube"
+      }
+    }, {
+      "iri" : "https://w3id.org/pvcollada/OctagonalTube",
+      "baseIri" : "https://w3id.org/pvcollada",
+      "annotations" : {
+        "altLabel" : [ {
+          "identifier" : "altLabel",
+          "language" : "en",
+          "value" : "octogon",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "OctagonalTube",
+        "en" : "octagonal torque tube"
       }
     }, {
       "iri" : "https://w3id.org/pvcollada/CircularTube",
@@ -1975,46 +2057,18 @@
     "id" : "181",
     "superClasses" : [ "2" ]
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#string",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "105",
-    "label" : {
-      "IRI-based" : "string"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#string",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "36",
-    "label" : {
-      "IRI-based" : "string"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "165",
-    "label" : {
-      "IRI-based" : "positiveInteger"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "189",
-    "label" : {
-      "IRI-based" : "positiveInteger"
-    }
-  }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "218",
+    "id" : "138",
     "label" : {
       "IRI-based" : "float"
     }
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
     "id" : "219",
     "label" : {
-      "IRI-based" : "positiveInteger"
+      "IRI-based" : "float"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
@@ -2026,7 +2080,35 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "221",
+    "id" : "157",
+    "label" : {
+      "IRI-based" : "float"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "149",
+    "label" : {
+      "IRI-based" : "float"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "74",
+    "label" : {
+      "IRI-based" : "positiveInteger"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "105",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "172",
     "label" : {
       "IRI-based" : "float"
     }
@@ -2064,7 +2146,7 @@
       "IRI-based" : "Post",
       "en" : "Structural Post"
     },
-    "id" : "79",
+    "id" : "77",
     "superClasses" : [ "140" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/PostShape",
@@ -2140,7 +2222,7 @@
         "en" : "rectangular post"
       }
     } ],
-    "id" : "23",
+    "id" : "24",
     "superClasses" : [ "2" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/PVColladaEntity",
@@ -2170,7 +2252,7 @@
       "IRI-based" : "PVColladaEntity",
       "en" : "PV-Collada Entity"
     },
-    "subClasses" : [ "39", "47", "1", "4", "17", "19", "21", "23", "25", "27", "127", "195", "37", "124", "161", "181", "121", "42", "140", "186" ],
+    "subClasses" : [ "5", "40", "1", "4", "18", "20", "22", "24", "26", "28", "127", "195", "124", "38", "161", "181", "121", "41", "140", "186" ],
     "id" : "2"
   }, {
     "iri" : "https://cwrusdle.bitbucket.io/mds/Racking",
@@ -2179,41 +2261,41 @@
     "label" : {
       "IRI-based" : "Racking"
     },
-    "subClasses" : [ "6" ],
+    "subClasses" : [ "15" ],
     "attributes" : [ "external" ],
     "id" : "167"
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "227",
+    "id" : "223",
     "label" : {
       "IRI-based" : "float"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "228",
+    "id" : "226",
+    "label" : {
+      "IRI-based" : "float"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "102",
+    "label" : {
+      "IRI-based" : "positiveInteger"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "136",
     "label" : {
       "IRI-based" : "float"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "72",
-    "label" : {
-      "IRI-based" : "float"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "109",
-    "label" : {
-      "IRI-based" : "float"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "96",
+    "id" : "132",
     "label" : {
       "IRI-based" : "float"
     }
@@ -2251,20 +2333,20 @@
       "IRI-based" : "PhysicalAsset",
       "en" : "Physical Asset"
     },
-    "subClasses" : [ "29", "98", "79", "70", "35", "6" ],
+    "subClasses" : [ "30", "98", "77", "70", "15", "36" ],
     "id" : "140",
     "superClasses" : [ "2" ]
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "229",
+    "id" : "227",
     "label" : {
-      "IRI-based" : "float"
+      "IRI-based" : "integer"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "107",
+    "id" : "228",
     "label" : {
       "IRI-based" : "float"
     }
@@ -2276,24 +2358,24 @@
       "closeMatch" : [ {
         "identifier" : "closeMatch",
         "language" : "undefined",
-        "value" : "https://cwrusdle.bitbucket.io/mds/CellTechnologyType",
+        "value" : "https://cwrusdle.bitbucket.io/mds/CellTechnology",
         "type" : "iri"
       }, {
         "identifier" : "closeMatch",
         "language" : "undefined",
-        "value" : "https://cwrusdle.bitbucket.io/mds/CellTechnology",
+        "value" : "https://cwrusdle.bitbucket.io/mds/CellTechnologyType",
         "type" : "iri"
-      } ],
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Enumeration of cell junction or contact architectures used in PV modules.",
-        "type" : "label"
       } ],
       "hasDomain" : [ {
         "identifier" : "hasDomain",
         "language" : "undefined",
         "value" : "builtenv",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Enumeration of cell junction or contact architectures used in PV modules.",
         "type" : "label"
       } ],
       "hasStudyStage" : [ {
@@ -2407,23 +2489,40 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "53",
+    "id" : "191",
     "label" : {
       "IRI-based" : "float"
     }
+  }, {
+    "iri" : "http://xmlns.com/foaf/0.1/Person",
+    "baseIri" : "http://xmlns.com/foaf/0.1",
+    "instances" : 0,
+    "label" : {
+      "IRI-based" : "Person"
+    },
+    "individuals" : [ {
+      "iri" : "https://thompsonaxiomata.com/about#brent-thompson",
+      "baseIri" : "https://thompsonaxiomata.com/about",
+      "annotations" : {
+        "name" : [ {
+          "identifier" : "name",
+          "language" : "undefined",
+          "value" : "Brent Alexander Thompson",
+          "type" : "label"
+        } ]
+      },
+      "labels" : {
+        "IRI-based" : "brent-thompson"
+      }
+    } ],
+    "attributes" : [ "external" ],
+    "id" : "229"
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "113",
-    "label" : {
-      "IRI-based" : "float"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#string",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
     "id" : "230",
     "label" : {
-      "IRI-based" : "string"
+      "IRI-based" : "float"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#integer",
@@ -2433,20 +2532,27 @@
       "IRI-based" : "integer"
     }
   }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "231",
+    "label" : {
+      "IRI-based" : "float"
+    }
+  }, {
     "iri" : "https://w3id.org/pvcollada/ModuleLayout",
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Cross-domain bridge entity that maps a module's position in the electrical circuit (position_in_string) to its physical location on a rack (row, column) via a reference to an instance_rack_ref.",
-        "type" : "label"
-      } ],
       "hasDomain" : [ {
         "identifier" : "hasDomain",
         "language" : "undefined",
         "value" : "builtenv",
+        "type" : "label"
+      } ],
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Cross-domain bridge entity that maps a module's position in the electrical circuit (position_in_string) to its physical location on a rack (row, column) via a reference to an instance_rack_ref.",
         "type" : "label"
       } ],
       "hasStudyStage" : [ {
@@ -2473,7 +2579,7 @@
       "en" : "Module Layout"
     },
     "id" : "86",
-    "superClasses" : [ "19" ]
+    "superClasses" : [ "22" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/Terrain",
     "baseIri" : "https://w3id.org/pvcollada",
@@ -2508,19 +2614,19 @@
       "IRI-based" : "Terrain",
       "en" : "Terrain"
     },
-    "id" : "29",
+    "id" : "30",
     "superClasses" : [ "140" ]
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "177",
+    "id" : "159",
     "label" : {
-      "IRI-based" : "integer"
+      "IRI-based" : "decimal"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "231",
+    "id" : "232",
     "label" : {
       "IRI-based" : "float"
     }
@@ -2529,16 +2635,16 @@
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "hasDomain" : [ {
-        "identifier" : "hasDomain",
-        "language" : "undefined",
-        "value" : "builtenv",
-        "type" : "label"
-      } ],
       "definition" : [ {
         "identifier" : "definition",
         "language" : "en",
         "value" : "A single MPPT channel instance within an inverter circuit instance, containing one or more strings or DC combiners.",
+        "type" : "label"
+      } ],
+      "hasDomain" : [ {
+        "identifier" : "hasDomain",
+        "language" : "undefined",
+        "value" : "builtenv",
         "type" : "label"
       } ],
       "hasStudyStage" : [ {
@@ -2558,8 +2664,8 @@
       "IRI-based" : "MPPTInput",
       "en" : "MPPT Input"
     },
-    "id" : "33",
-    "superClasses" : [ "19" ]
+    "id" : "34",
+    "superClasses" : [ "22" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/Gap",
     "baseIri" : "https://w3id.org/pvcollada",
@@ -2631,22 +2737,22 @@
       "en" : "Optimizer Instance"
     },
     "id" : "49",
-    "superClasses" : [ "19" ]
+    "superClasses" : [ "22" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/ModuleArray",
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "hasDomain" : [ {
-        "identifier" : "hasDomain",
-        "language" : "undefined",
-        "value" : "builtenv",
-        "type" : "label"
-      } ],
       "definition" : [ {
         "identifier" : "definition",
         "language" : "en",
         "value" : "An ordered collection of modules within a string, each described by a ModuleLayout that maps a circuit position to a physical rack cell.",
+        "type" : "label"
+      } ],
+      "hasDomain" : [ {
+        "identifier" : "hasDomain",
+        "language" : "undefined",
+        "value" : "builtenv",
         "type" : "label"
       } ],
       "hasStudyStage" : [ {
@@ -2666,19 +2772,12 @@
       "IRI-based" : "ModuleArray",
       "en" : "Module Array"
     },
-    "id" : "64",
-    "superClasses" : [ "19" ]
+    "id" : "62",
+    "superClasses" : [ "22" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "138",
-    "label" : {
-      "IRI-based" : "float"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "238",
+    "id" : "115",
     "label" : {
       "IRI-based" : "float"
     }
@@ -2690,34 +2789,41 @@
       "IRI-based" : "string"
     }
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "193",
+    "id" : "165",
     "label" : {
-      "IRI-based" : "string"
+      "IRI-based" : "positiveInteger"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "77",
+    "id" : "239",
     "label" : {
       "IRI-based" : "positiveInteger"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "240",
+    "label" : {
+      "IRI-based" : "float"
     }
   }, {
     "iri" : "https://w3id.org/pvcollada/Project",
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "hasDomain" : [ {
-        "identifier" : "hasDomain",
-        "language" : "undefined",
-        "value" : "builtenv",
-        "type" : "label"
-      } ],
       "definition" : [ {
         "identifier" : "definition",
         "language" : "en",
         "value" : "Top-level project metadata for a PV-Collada file, recording system capacity, string and module counts, geographic projection, and boundary.",
+        "type" : "label"
+      } ],
+      "hasDomain" : [ {
+        "identifier" : "hasDomain",
+        "language" : "undefined",
+        "value" : "builtenv",
         "type" : "label"
       } ],
       "hasStudyStage" : [ {
@@ -2743,84 +2849,84 @@
       "IRI-based" : "Project",
       "en" : "PV Project"
     },
-    "id" : "35",
+    "id" : "36",
     "superClasses" : [ "146", "140" ]
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "239",
-    "label" : {
-      "IRI-based" : "positiveInteger"
-    }
-  }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "241",
-    "label" : {
-      "IRI-based" : "float"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "243",
-    "label" : {
-      "IRI-based" : "integer"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "102",
-    "label" : {
-      "IRI-based" : "positiveInteger"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "198",
-    "label" : {
-      "IRI-based" : "positiveInteger"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "248",
-    "label" : {
-      "IRI-based" : "positiveInteger"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "115",
-    "label" : {
-      "IRI-based" : "float"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "216",
+    "id" : "204",
     "label" : {
       "IRI-based" : "float"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "60",
+    "id" : "242",
     "label" : {
       "IRI-based" : "positiveInteger"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "251",
+    "id" : "43",
     "label" : {
       "IRI-based" : "float"
     }
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "252",
+    "id" : "53",
     "label" : {
-      "IRI-based" : "positiveInteger"
+      "IRI-based" : "float"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "213",
+    "label" : {
+      "IRI-based" : "float"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "45",
+    "label" : {
+      "IRI-based" : "float"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "109",
+    "label" : {
+      "IRI-based" : "float"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "107",
+    "label" : {
+      "IRI-based" : "float"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "211",
+    "label" : {
+      "IRI-based" : "float"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "134",
+    "label" : {
+      "IRI-based" : "float"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "126",
+    "label" : {
+      "IRI-based" : "float"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
@@ -2832,37 +2938,37 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "172",
+    "id" : "252",
     "label" : {
       "IRI-based" : "float"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "254",
+    "id" : "255",
     "label" : {
       "IRI-based" : "boolean"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "7",
+    "id" : "113",
     "label" : {
       "IRI-based" : "float"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "155",
+    "id" : "209",
     "label" : {
       "IRI-based" : "string"
     }
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "74",
+    "id" : "153",
     "label" : {
-      "IRI-based" : "positiveInteger"
+      "IRI-based" : "float"
     }
   }, {
     "iri" : "https://w3id.org/pvcollada/String",
@@ -2899,18 +3005,18 @@
       "en" : "PV String"
     },
     "id" : "51",
-    "superClasses" : [ "19" ]
+    "superClasses" : [ "22" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "99",
+    "id" : "258",
     "label" : {
       "IRI-based" : "float"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "134",
+    "id" : "216",
     "label" : {
       "IRI-based" : "float"
     }
@@ -2990,15 +3096,8 @@
       "IRI-based" : "Module",
       "en" : "PV Module Product"
     },
-    "id" : "13",
-    "superClasses" : [ "1", "145" ]
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "119",
-    "label" : {
-      "IRI-based" : "float"
-    }
+    "id" : "11",
+    "superClasses" : [ "5", "145" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
@@ -3009,56 +3108,63 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "214",
+    "id" : "261",
     "label" : {
       "IRI-based" : "float"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "90",
+    "label" : {
+      "IRI-based" : "boolean"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "111",
+    "id" : "31",
     "label" : {
       "IRI-based" : "positiveInteger"
     }
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "256",
-    "label" : {
-      "IRI-based" : "float"
-    }
-  }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "261",
+    "id" : "155",
     "label" : {
       "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "237",
+    "id" : "92",
     "label" : {
       "IRI-based" : "float"
     }
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
+    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "234",
+    "id" : "198",
     "label" : {
-      "IRI-based" : "float"
+      "IRI-based" : "positiveInteger"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "258",
+    "id" : "262",
     "label" : {
       "IRI-based" : "float"
     }
   }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "254",
+    "label" : {
+      "IRI-based" : "positiveInteger"
+    }
+  }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "264",
+    "id" : "265",
     "label" : {
       "IRI-based" : "float"
     }
@@ -3085,16 +3191,16 @@
         "value" : "Characterization",
         "type" : "label"
       } ],
-      "hasSubDomain" : [ {
-        "identifier" : "hasSubDomain",
-        "language" : "undefined",
-        "value" : "pvcollada",
-        "type" : "label"
-      } ],
       "scopeNote" : [ {
         "identifier" : "scopeNote",
         "language" : "en",
         "value" : "Corresponds to inverter_type_object. Declared as a subclass of mds:Inverter to align with MDS-Onto.",
+        "type" : "label"
+      } ],
+      "hasSubDomain" : [ {
+        "identifier" : "hasSubDomain",
+        "language" : "undefined",
+        "value" : "pvcollada",
         "type" : "label"
       } ]
     },
@@ -3102,8 +3208,8 @@
       "IRI-based" : "Inverter",
       "en" : "PV Inverter Product"
     },
-    "id" : "10",
-    "superClasses" : [ "1", "130" ]
+    "id" : "8",
+    "superClasses" : [ "5", "130" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/Optimizer",
     "baseIri" : "https://w3id.org/pvcollada",
@@ -3144,8 +3250,8 @@
       "IRI-based" : "Optimizer",
       "en" : "Power Optimizer Product"
     },
-    "id" : "12",
-    "superClasses" : [ "1" ]
+    "id" : "9",
+    "superClasses" : [ "5" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/FixedTiltRack",
     "baseIri" : "https://w3id.org/pvcollada",
@@ -3175,53 +3281,53 @@
       "en" : "Fixed Tilt Rack"
     },
     "id" : "199",
-    "superClasses" : [ "6" ]
+    "superClasses" : [ "15" ]
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "251",
+    "label" : {
+      "IRI-based" : "float"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "119",
+    "label" : {
+      "IRI-based" : "float"
+    }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "263",
+    "id" : "79",
+    "label" : {
+      "IRI-based" : "positiveInteger"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "177",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "237",
     "label" : {
       "IRI-based" : "positiveInteger"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "270",
+    "id" : "235",
     "label" : {
       "IRI-based" : "float"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "212",
-    "label" : {
-      "IRI-based" : "float"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#boolean",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "92",
-    "label" : {
-      "IRI-based" : "boolean"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "132",
-    "label" : {
-      "IRI-based" : "float"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "90",
-    "label" : {
-      "IRI-based" : "float"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "273",
+    "id" : "84",
     "label" : {
       "IRI-based" : "float"
     }
@@ -3232,64 +3338,64 @@
     "label" : {
       "IRI-based" : "PhotovoltaicModule"
     },
-    "subClasses" : [ "13" ],
+    "subClasses" : [ "11" ],
     "attributes" : [ "external" ],
     "id" : "145"
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
+    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "41",
+    "id" : "282",
     "label" : {
-      "IRI-based" : "float"
+      "IRI-based" : "positiveInteger"
     }
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#decimal",
+    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "159",
+    "id" : "189",
     "label" : {
-      "IRI-based" : "decimal"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "84",
-    "label" : {
-      "IRI-based" : "float"
+      "IRI-based" : "positiveInteger"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "94",
-    "label" : {
-      "IRI-based" : "float"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "285",
+    "id" : "72",
     "label" : {
       "IRI-based" : "float"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "179",
+    "id" : "193",
     "label" : {
       "IRI-based" : "string"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "266",
-    "label" : {
-      "IRI-based" : "float"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "210",
+    "id" : "284",
     "label" : {
       "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "60",
+    "label" : {
+      "IRI-based" : "positiveInteger"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "264",
+    "label" : {
+      "IRI-based" : "positiveInteger"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "111",
+    "label" : {
+      "IRI-based" : "positiveInteger"
     }
   }, {
     "iri" : "https://w3id.org/pvcollada/DCCombinerInstance",
@@ -3326,22 +3432,22 @@
       "en" : "DC Combiner Instance"
     },
     "id" : "81",
-    "superClasses" : [ "19" ]
+    "superClasses" : [ "22" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/Cable",
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "hasDomain" : [ {
-        "identifier" : "hasDomain",
-        "language" : "undefined",
-        "value" : "builtenv",
-        "type" : "label"
-      } ],
       "definition" : [ {
         "identifier" : "definition",
         "language" : "en",
         "value" : "Product-level specification for a PV cable, including cross-sectional area, conductor count, material, and electrical resistance.",
+        "type" : "label"
+      } ],
+      "hasDomain" : [ {
+        "identifier" : "hasDomain",
+        "language" : "undefined",
+        "value" : "builtenv",
         "type" : "label"
       } ],
       "hasStudyStage" : [ {
@@ -3367,23 +3473,23 @@
       "IRI-based" : "Cable",
       "en" : "Cable Product"
     },
-    "id" : "9",
-    "superClasses" : [ "1" ]
+    "id" : "7",
+    "superClasses" : [ "5" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/TransformerInstance",
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "hasDomain" : [ {
-        "identifier" : "hasDomain",
-        "language" : "undefined",
-        "value" : "builtenv",
-        "type" : "label"
-      } ],
       "definition" : [ {
         "identifier" : "definition",
         "language" : "en",
         "value" : "An instance of a transformer in the electrical circuit.",
+        "type" : "label"
+      } ],
+      "hasDomain" : [ {
+        "identifier" : "hasDomain",
+        "language" : "undefined",
+        "value" : "builtenv",
         "type" : "label"
       } ],
       "hasStudyStage" : [ {
@@ -3404,22 +3510,22 @@
       "en" : "Transformer Instance"
     },
     "id" : "55",
-    "superClasses" : [ "19" ]
+    "superClasses" : [ "22" ]
   }, {
     "iri" : "https://w3id.org/pvcollada/ACCombinerInstance",
     "baseIri" : "https://w3id.org/pvcollada",
     "instances" : 0,
     "annotations" : {
-      "hasDomain" : [ {
-        "identifier" : "hasDomain",
-        "language" : "undefined",
-        "value" : "builtenv",
-        "type" : "label"
-      } ],
       "definition" : [ {
         "identifier" : "definition",
         "language" : "en",
         "value" : "An instance of an AC combiner panel in the electrical circuit.",
+        "type" : "label"
+      } ],
+      "hasDomain" : [ {
+        "identifier" : "hasDomain",
+        "language" : "undefined",
+        "value" : "builtenv",
         "type" : "label"
       } ],
       "hasStudyStage" : [ {
@@ -3439,26 +3545,26 @@
       "IRI-based" : "ACCombinerInstance",
       "en" : "AC Combiner Instance"
     },
-    "id" : "57",
-    "superClasses" : [ "19" ]
+    "id" : "58",
+    "superClasses" : [ "22" ]
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "136",
+    "id" : "247",
     "label" : {
       "IRI-based" : "float"
     }
   }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#positiveInteger",
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "30",
+    "id" : "279",
     "label" : {
-      "IRI-based" : "positiveInteger"
+      "IRI-based" : "string"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "148",
+    "id" : "302",
     "label" : {
       "IRI-based" : "float"
     }
@@ -3479,49 +3585,49 @@
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "153",
+    "id" : "99",
     "label" : {
       "IRI-based" : "float"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "126",
+    "id" : "16",
+    "label" : {
+      "IRI-based" : "float"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#integer",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "179",
+    "label" : {
+      "IRI-based" : "integer"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "287",
+    "label" : {
+      "IRI-based" : "float"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#string",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "37",
+    "label" : {
+      "IRI-based" : "string"
+    }
+  }, {
+    "iri" : "http://www.w3.org/2001/XMLSchema#float",
+    "baseIri" : "http://www.w3.org/2001/XMLSchema",
+    "id" : "96",
     "label" : {
       "IRI-based" : "float"
     }
   }, {
     "iri" : "http://www.w3.org/2001/XMLSchema#float",
     "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "224",
-    "label" : {
-      "IRI-based" : "float"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "191",
-    "label" : {
-      "IRI-based" : "float"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "296",
-    "label" : {
-      "IRI-based" : "float"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "272",
-    "label" : {
-      "IRI-based" : "float"
-    }
-  }, {
-    "iri" : "http://www.w3.org/2001/XMLSchema#float",
-    "baseIri" : "http://www.w3.org/2001/XMLSchema",
-    "id" : "157",
+    "id" : "301",
     "label" : {
       "IRI-based" : "float"
     }
@@ -3533,49 +3639,49 @@
     "id" : "3",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "5",
+    "id" : "14",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "16",
+    "id" : "17",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "18",
+    "id" : "19",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "20",
+    "id" : "21",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "22",
+    "id" : "23",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "24",
+    "id" : "25",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "26",
+    "id" : "27",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "28",
+    "id" : "29",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "31",
+    "id" : "32",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "34",
+    "id" : "35",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "38",
+    "id" : "39",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "40",
+    "id" : "42",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "43",
+    "id" : "44",
     "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "45",
-    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "46",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "47",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "48",
@@ -3593,7 +3699,7 @@
     "id" : "56",
     "type" : "rdfs:SubClassOf"
   }, {
-    "id" : "58",
+    "id" : "57",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "59",
@@ -3624,10 +3730,10 @@
     "type" : "owl:objectProperty"
   }, {
     "id" : "76",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "78",
-    "type" : "owl:objectProperty"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "80",
     "type" : "rdfs:SubClassOf"
@@ -3732,10 +3838,10 @@
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "147",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "149",
     "type" : "owl:objectProperty"
+  }, {
+    "id" : "148",
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "150",
     "type" : "owl:objectProperty"
@@ -3842,55 +3948,55 @@
     "id" : "203",
     "type" : "owl:datatypeProperty"
   }, {
+    "id" : "205",
+    "type" : "owl:objectProperty"
+  }, {
     "id" : "206",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "208",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "209",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "211",
+    "id" : "210",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "213",
+    "id" : "212",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "215",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "217",
+    "id" : "218",
+    "type" : "owl:objectProperty"
+  }, {
+    "id" : "221",
     "type" : "owl:objectProperty"
   }, {
     "id" : "222",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "223",
     "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "224",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "225",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "226",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "232",
-    "type" : "owl:objectProperty"
-  }, {
     "id" : "233",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:objectProperty"
   }, {
-    "id" : "235",
+    "id" : "234",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "236",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "240",
+    "id" : "238",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "242",
+    "id" : "241",
+    "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "243",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "244",
@@ -3902,11 +4008,11 @@
     "id" : "246",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "247",
-    "type" : "owl:datatypeProperty"
+    "id" : "248",
+    "type" : "owl:objectProperty"
   }, {
     "id" : "249",
-    "type" : "owl:objectProperty"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "250",
     "type" : "owl:datatypeProperty"
@@ -3914,7 +4020,7 @@
     "id" : "253",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "255",
+    "id" : "256",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "257",
@@ -3923,10 +4029,10 @@
     "id" : "259",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "262",
+    "id" : "263",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "265",
+    "id" : "266",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "267",
@@ -3938,11 +4044,20 @@
     "id" : "269",
     "type" : "owl:datatypeProperty"
   }, {
+    "id" : "270",
+    "type" : "owl:datatypeProperty"
+  }, {
     "id" : "271",
     "type" : "owl:datatypeProperty"
   }, {
+    "id" : "272",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "273",
+    "type" : "rdfs:SubClassOf"
+  }, {
     "id" : "274",
-    "type" : "owl:datatypeProperty"
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "275",
     "type" : "rdfs:SubClassOf"
@@ -3951,33 +4066,24 @@
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "277",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "278",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "279",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "280",
     "type" : "owl:objectProperty"
   }, {
-    "id" : "281",
+    "id" : "278",
     "type" : "owl:datatypeProperty"
   }, {
-    "id" : "282",
+    "id" : "280",
+    "type" : "rdfs:SubClassOf"
+  }, {
+    "id" : "281",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "283",
-    "type" : "rdfs:SubClassOf"
+    "type" : "owl:objectProperty"
   }, {
-    "id" : "284",
+    "id" : "285",
     "type" : "owl:objectProperty"
   }, {
     "id" : "286",
-    "type" : "owl:objectProperty"
-  }, {
-    "id" : "287",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "288",
@@ -3987,13 +4093,13 @@
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "290",
-    "type" : "owl:datatypeProperty"
+    "type" : "owl:objectProperty"
   }, {
     "id" : "291",
     "type" : "owl:objectProperty"
   }, {
     "id" : "292",
-    "type" : "owl:objectProperty"
+    "type" : "owl:datatypeProperty"
   }, {
     "id" : "293",
     "type" : "owl:disjointWith"
@@ -4003,6 +4109,9 @@
   }, {
     "id" : "295",
     "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "296",
+    "type" : "rdfs:SubClassOf"
   }, {
     "id" : "297",
     "type" : "rdfs:SubClassOf"
@@ -4014,12 +4123,6 @@
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "300",
-    "type" : "rdfs:SubClassOf"
-  }, {
-    "id" : "301",
-    "type" : "owl:datatypeProperty"
-  }, {
-    "id" : "302",
     "type" : "owl:datatypeProperty"
   }, {
     "id" : "303",
@@ -4036,21 +4139,24 @@
   }, {
     "id" : "307",
     "type" : "owl:datatypeProperty"
+  }, {
+    "id" : "308",
+    "type" : "owl:datatypeProperty"
   } ],
   "propertyAttribute" : [ {
     "range" : "2",
     "domain" : "1",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "0"
   }, {
     "range" : "2",
     "domain" : "4",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "3"
   }, {
     "iri" : "https://w3id.org/pvcollada/trackerSlope",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "7",
+    "range" : "16",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -4069,43 +4175,43 @@
       "IRI-based" : "trackerSlope",
       "en" : "tracker slope"
     },
-    "domain" : "6",
+    "domain" : "15",
     "attributes" : [ "datatype" ],
-    "id" : "5"
+    "id" : "14"
   }, {
     "range" : "2",
-    "domain" : "17",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "16"
+    "domain" : "18",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "17"
   }, {
     "range" : "2",
-    "domain" : "19",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "18"
+    "domain" : "20",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "19"
   }, {
     "range" : "2",
-    "domain" : "21",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "20"
+    "domain" : "22",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "21"
   }, {
     "range" : "2",
-    "domain" : "23",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "22"
+    "domain" : "24",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "23"
   }, {
     "range" : "2",
-    "domain" : "25",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "24"
+    "domain" : "26",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "25"
   }, {
     "range" : "2",
-    "domain" : "27",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "26"
+    "domain" : "28",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "27"
   }, {
     "iri" : "https://w3id.org/pvcollada/vertexCount",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "30",
+    "range" : "31",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -4118,13 +4224,13 @@
       "IRI-based" : "vertexCount",
       "en" : "vertex count"
     },
-    "domain" : "29",
+    "domain" : "30",
     "attributes" : [ "datatype" ],
-    "id" : "28"
+    "id" : "29"
   }, {
     "iri" : "https://w3id.org/pvcollada/hasMPPTInput",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "33",
+    "range" : "34",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -4137,13 +4243,13 @@
       "IRI-based" : "hasMPPTInput",
       "en" : "has MPPT input"
     },
-    "domain" : "32",
+    "domain" : "33",
     "attributes" : [ "object" ],
-    "id" : "31"
+    "id" : "32"
   }, {
     "iri" : "https://w3id.org/pvcollada/localProjection",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "36",
+    "range" : "37",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -4156,13 +4262,13 @@
       "IRI-based" : "localProjection",
       "en" : "local projection"
     },
-    "domain" : "35",
+    "domain" : "36",
     "attributes" : [ "datatype" ],
-    "id" : "34"
+    "id" : "35"
   }, {
     "iri" : "https://w3id.org/pvcollada/hasInverterType",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "39",
+    "range" : "40",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -4175,13 +4281,13 @@
       "IRI-based" : "hasInverterType",
       "en" : "has inverter type"
     },
-    "domain" : "10",
+    "domain" : "8",
     "attributes" : [ "object" ],
-    "id" : "38"
+    "id" : "39"
   }, {
     "iri" : "https://w3id.org/pvcollada/bifacialFactor",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "41",
+    "range" : "43",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -4194,13 +4300,13 @@
       "IRI-based" : "bifacialFactor",
       "en" : "bifaciality factor"
     },
-    "domain" : "13",
+    "domain" : "11",
     "attributes" : [ "datatype" ],
-    "id" : "40"
+    "id" : "42"
   }, {
     "iri" : "https://w3id.org/pvcollada/moduleLength",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "44",
+    "range" : "45",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -4225,28 +4331,28 @@
       "IRI-based" : "moduleLength",
       "en" : "module length"
     },
-    "domain" : "13",
+    "domain" : "11",
     "attributes" : [ "datatype" ],
-    "id" : "43"
+    "id" : "44"
   }, {
     "range" : "2",
-    "domain" : "39",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "45"
-  }, {
-    "range" : "2",
-    "domain" : "47",
-    "attributes" : [ "anonymous", "object" ],
+    "domain" : "5",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "46"
   }, {
-    "range" : "19",
+    "range" : "2",
+    "domain" : "40",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "47"
+  }, {
+    "range" : "22",
     "domain" : "49",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "48"
   }, {
-    "range" : "19",
+    "range" : "22",
     "domain" : "51",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "50"
   }, {
     "iri" : "https://w3id.org/pvcollada/crossSection",
@@ -4270,24 +4376,24 @@
       "IRI-based" : "crossSection",
       "en" : "cross-section area"
     },
-    "domain" : "9",
+    "domain" : "7",
     "attributes" : [ "datatype" ],
     "id" : "52"
   }, {
-    "range" : "19",
+    "range" : "22",
     "domain" : "55",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "54"
   }, {
-    "range" : "19",
-    "domain" : "57",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "22",
+    "domain" : "34",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "56"
   }, {
-    "range" : "19",
-    "domain" : "33",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "58"
+    "range" : "22",
+    "domain" : "58",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "57"
   }, {
     "iri" : "https://w3id.org/pvcollada/numCells",
     "baseIri" : "https://w3id.org/pvcollada",
@@ -4310,33 +4416,33 @@
       "IRI-based" : "numCells",
       "en" : "number of cells"
     },
-    "domain" : "13",
+    "domain" : "11",
     "attributes" : [ "datatype" ],
     "id" : "59"
   }, {
-    "range" : "19",
+    "range" : "22",
     "domain" : "62",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "61"
   }, {
-    "range" : "19",
+    "range" : "22",
     "domain" : "64",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "63"
   }, {
-    "range" : "19",
-    "domain" : "32",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "22",
+    "domain" : "33",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "65"
   }, {
-    "range" : "19",
+    "range" : "22",
     "domain" : "67",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "66"
   }, {
     "iri" : "https://w3id.org/pvcollada/hasGapType",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "42",
+    "range" : "41",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -4374,7 +4480,7 @@
       "IRI-based" : "impedance",
       "en" : "impedance per unit length"
     },
-    "domain" : "9",
+    "domain" : "7",
     "attributes" : [ "datatype" ],
     "id" : "71"
   }, {
@@ -4393,13 +4499,13 @@
       "IRI-based" : "triangleCount",
       "en" : "triangle count"
     },
-    "domain" : "29",
+    "domain" : "30",
     "attributes" : [ "datatype" ],
     "id" : "73"
   }, {
     "iri" : "https://w3id.org/pvcollada/hasCableToNeighbor",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "62",
+    "range" : "64",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -4416,9 +4522,28 @@
     "attributes" : [ "object" ],
     "id" : "75"
   }, {
+    "iri" : "https://w3id.org/pvcollada/hasPostShape",
+    "baseIri" : "https://w3id.org/pvcollada",
+    "range" : "24",
+    "annotations" : {
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Associates a post with its cross-section shape.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasPostShape",
+      "en" : "has post shape"
+    },
+    "domain" : "77",
+    "attributes" : [ "object" ],
+    "id" : "76"
+  }, {
     "iri" : "https://w3id.org/pvcollada/numStrings",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "77",
+    "range" : "79",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -4442,37 +4567,18 @@
       "IRI-based" : "numStrings",
       "en" : "number of internal strings"
     },
-    "domain" : "13",
+    "domain" : "11",
     "attributes" : [ "datatype" ],
-    "id" : "76"
-  }, {
-    "iri" : "https://w3id.org/pvcollada/hasPostShape",
-    "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "23",
-    "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Associates a post with its cross-section shape.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "hasPostShape",
-      "en" : "has post shape"
-    },
-    "domain" : "79",
-    "attributes" : [ "object" ],
     "id" : "78"
   }, {
-    "range" : "19",
+    "range" : "22",
     "domain" : "81",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "80"
   }, {
-    "range" : "6",
+    "range" : "15",
     "domain" : "68",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "82"
   }, {
     "iri" : "https://w3id.org/pvcollada/capacityAC",
@@ -4502,23 +4608,42 @@
       "IRI-based" : "capacityAC",
       "en" : "maximum AC capacity"
     },
-    "domain" : "10",
+    "domain" : "8",
     "attributes" : [ "datatype" ],
     "id" : "83"
   }, {
-    "range" : "19",
+    "range" : "22",
     "domain" : "86",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "85"
   }, {
-    "range" : "19",
+    "range" : "22",
     "domain" : "88",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "87"
+  }, {
+    "iri" : "https://w3id.org/pvcollada/rigid",
+    "baseIri" : "https://w3id.org/pvcollada",
+    "range" : "90",
+    "annotations" : {
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "True if the gap is rigid; false if it allows torque tube flexion.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "rigid",
+      "en" : "rigid"
+    },
+    "domain" : "70",
+    "attributes" : [ "datatype" ],
+    "id" : "89"
   }, {
     "iri" : "https://w3id.org/pvcollada/selfConsumption",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "90",
+    "range" : "92",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -4543,32 +4668,38 @@
       "IRI-based" : "selfConsumption",
       "en" : "self consumption"
     },
-    "domain" : "10",
+    "domain" : "8",
     "attributes" : [ "datatype" ],
-    "id" : "89"
+    "id" : "91"
   }, {
-    "iri" : "https://w3id.org/pvcollada/rigid",
+    "iri" : "https://w3id.org/pvcollada/efficiencyStandardValue",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "92",
+    "range" : "94",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
         "language" : "en",
-        "value" : "True if the gap is rigid; false if it allows torque tube flexion.",
+        "value" : "Weighted efficiency computed per the standard specified by efficiencyStandardType.",
+        "type" : "label"
+      } ],
+      "scopeNote" : [ {
+        "identifier" : "scopeNote",
+        "language" : "en",
+        "value" : "Unit: %; range 0–100",
         "type" : "label"
       } ]
     },
     "label" : {
-      "IRI-based" : "rigid",
-      "en" : "rigid"
+      "IRI-based" : "efficiencyStandardValue",
+      "en" : "efficiency standard value"
     },
-    "domain" : "70",
+    "domain" : "8",
     "attributes" : [ "datatype" ],
-    "id" : "91"
+    "id" : "93"
   }, {
     "iri" : "https://w3id.org/pvcollada/capacityDC",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "94",
+    "range" : "96",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -4593,32 +4724,7 @@
       "IRI-based" : "capacityDC",
       "en" : "maximum DC capacity"
     },
-    "domain" : "10",
-    "attributes" : [ "datatype" ],
-    "id" : "93"
-  }, {
-    "iri" : "https://w3id.org/pvcollada/efficiencyStandardValue",
-    "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "96",
-    "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Weighted efficiency computed per the standard specified by efficiencyStandardType.",
-        "type" : "label"
-      } ],
-      "scopeNote" : [ {
-        "identifier" : "scopeNote",
-        "language" : "en",
-        "value" : "Unit: %; range 0–100",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "efficiencyStandardValue",
-      "en" : "efficiency standard value"
-    },
-    "domain" : "10",
+    "domain" : "8",
     "attributes" : [ "datatype" ],
     "id" : "95"
   }, {
@@ -4643,7 +4749,7 @@
   }, {
     "iri" : "https://w3id.org/pvcollada/hasModuleArray",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "64",
+    "range" : "62",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -4675,7 +4781,7 @@
       "IRI-based" : "numCellsWidth",
       "en" : "number of cells in width"
     },
-    "domain" : "13",
+    "domain" : "11",
     "attributes" : [ "datatype" ],
     "id" : "101"
   }, {
@@ -4719,7 +4825,7 @@
       "IRI-based" : "heightAboveGround",
       "en" : "height above ground"
     },
-    "domain" : "6",
+    "domain" : "15",
     "attributes" : [ "datatype" ],
     "id" : "106"
   }, {
@@ -4757,7 +4863,7 @@
       "IRI-based" : "tableCount",
       "en" : "table count"
     },
-    "domain" : "35",
+    "domain" : "36",
     "attributes" : [ "datatype" ],
     "id" : "110"
   }, {
@@ -4813,7 +4919,7 @@
       "IRI-based" : "nomPowerAC",
       "en" : "nominal AC power"
     },
-    "domain" : "10",
+    "domain" : "8",
     "attributes" : [ "datatype" ],
     "id" : "114"
   }, {
@@ -4851,7 +4957,7 @@
       "IRI-based" : "trackerHeight",
       "en" : "tracker height"
     },
-    "domain" : "6",
+    "domain" : "15",
     "attributes" : [ "datatype" ],
     "id" : "118"
   }, {
@@ -4870,13 +4976,13 @@
       "IRI-based" : "hasConductorMaterial",
       "en" : "has conductor material"
     },
-    "domain" : "9",
+    "domain" : "7",
     "attributes" : [ "object" ],
     "id" : "120"
   }, {
     "iri" : "https://w3id.org/pvcollada/hasTableType",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "27",
+    "range" : "28",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -4908,7 +5014,7 @@
       "IRI-based" : "hasPostInclination",
       "en" : "has post inclination"
     },
-    "domain" : "79",
+    "domain" : "77",
     "attributes" : [ "object" ],
     "id" : "123"
   }, {
@@ -4931,12 +5037,12 @@
       "seeAlso" : [ {
         "identifier" : "seeAlso",
         "language" : "undefined",
-        "value" : "https://cwrusdle.bitbucket.io/mds/OpenCircuitVoltage",
+        "value" : "https://cwrusdle.bitbucket.io/mds/NameplateOpenCircuitVoltage",
         "type" : "iri"
       }, {
         "identifier" : "seeAlso",
         "language" : "undefined",
-        "value" : "https://cwrusdle.bitbucket.io/mds/NameplateOpenCircuitVoltage",
+        "value" : "https://cwrusdle.bitbucket.io/mds/OpenCircuitVoltage",
         "type" : "iri"
       } ],
       "scopeNote" : [ {
@@ -4950,7 +5056,7 @@
       "IRI-based" : "vOc",
       "en" : "open-circuit voltage at STC"
     },
-    "domain" : "13",
+    "domain" : "11",
     "attributes" : [ "datatype" ],
     "id" : "125"
   }, {
@@ -4976,7 +5082,7 @@
       "en" : "tracker azimuth"
     },
     "minCardinality" : "1",
-    "domain" : "6",
+    "domain" : "15",
     "attributes" : [ "datatype" ],
     "id" : "128"
   }, {
@@ -5001,7 +5107,7 @@
       "IRI-based" : "resistance",
       "en" : "resistance per unit length"
     },
-    "domain" : "9",
+    "domain" : "7",
     "attributes" : [ "datatype" ],
     "id" : "131"
   }, {
@@ -5052,7 +5158,7 @@
       "en" : "rack azimuth"
     },
     "minCardinality" : "1",
-    "domain" : "6",
+    "domain" : "15",
     "attributes" : [ "datatype" ],
     "id" : "135"
   }, {
@@ -5071,18 +5177,18 @@
       "IRI-based" : "postLength",
       "en" : "post total length"
     },
-    "domain" : "79",
+    "domain" : "77",
     "attributes" : [ "datatype" ],
     "id" : "137"
   }, {
     "range" : "140",
     "domain" : "70",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "139"
   }, {
     "iri" : "https://w3id.org/pvcollada/referencesRack",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "6",
+    "range" : "15",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -5106,23 +5212,42 @@
     "id" : "141"
   }, {
     "range" : "140",
-    "domain" : "35",
-    "attributes" : [ "anonymous", "object" ],
+    "domain" : "15",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "142"
   }, {
     "range" : "140",
-    "domain" : "6",
-    "attributes" : [ "anonymous", "object" ],
+    "domain" : "36",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "143"
   }, {
     "range" : "145",
-    "domain" : "13",
-    "attributes" : [ "anonymous", "object" ],
+    "domain" : "11",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "144"
+  }, {
+    "iri" : "https://w3id.org/pvcollada/hasMPPTUnit",
+    "baseIri" : "https://w3id.org/pvcollada",
+    "range" : "6",
+    "annotations" : {
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Associates an inverter product with its MPPT channel specifications.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "hasMPPTUnit",
+      "en" : "has MPPT unit"
+    },
+    "domain" : "8",
+    "attributes" : [ "object" ],
+    "id" : "147"
   }, {
     "iri" : "https://w3id.org/pvcollada/vOutAC",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "148",
+    "range" : "149",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -5147,28 +5272,9 @@
       "IRI-based" : "vOutAC",
       "en" : "nominal AC output voltage"
     },
-    "domain" : "10",
+    "domain" : "8",
     "attributes" : [ "datatype" ],
-    "id" : "147"
-  }, {
-    "iri" : "https://w3id.org/pvcollada/hasMPPTUnit",
-    "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "8",
-    "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Associates an inverter product with its MPPT channel specifications.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "hasMPPTUnit",
-      "en" : "has MPPT unit"
-    },
-    "domain" : "10",
-    "attributes" : [ "object" ],
-    "id" : "149"
+    "id" : "148"
   }, {
     "iri" : "https://w3id.org/pvcollada/hasOptimizerArray",
     "baseIri" : "https://w3id.org/pvcollada",
@@ -5191,7 +5297,7 @@
   }, {
     "iri" : "https://w3id.org/pvcollada/referencesTransformerProduct",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "15",
+    "range" : "13",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -5235,7 +5341,7 @@
       "IRI-based" : "vOut",
       "en" : "nominal output voltage"
     },
-    "domain" : "15",
+    "domain" : "13",
     "attributes" : [ "datatype" ],
     "id" : "152"
   }, {
@@ -5316,13 +5422,13 @@
       "IRI-based" : "cableLength",
       "en" : "cable length"
     },
-    "domain" : "62",
+    "domain" : "64",
     "attributes" : [ "datatype" ],
     "id" : "158"
   }, {
     "iri" : "https://w3id.org/pvcollada/hasModuleType",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "47",
+    "range" : "1",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -5335,7 +5441,7 @@
       "IRI-based" : "hasModuleType",
       "en" : "has module type"
     },
-    "domain" : "13",
+    "domain" : "11",
     "attributes" : [ "object" ],
     "id" : "160"
   }, {
@@ -5354,7 +5460,7 @@
       "IRI-based" : "projectName",
       "en" : "project name"
     },
-    "domain" : "35",
+    "domain" : "36",
     "attributes" : [ "datatype" ],
     "id" : "162"
   }, {
@@ -5373,18 +5479,18 @@
       "IRI-based" : "moduleCount",
       "en" : "module count"
     },
-    "domain" : "35",
+    "domain" : "36",
     "attributes" : [ "datatype" ],
     "id" : "164"
   }, {
     "range" : "167",
-    "domain" : "6",
-    "attributes" : [ "anonymous", "object" ],
+    "domain" : "15",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "166"
   }, {
     "iri" : "https://w3id.org/pvcollada/hasRackType",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "17",
+    "range" : "18",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -5397,18 +5503,18 @@
       "IRI-based" : "hasRackType",
       "en" : "has rack type"
     },
-    "domain" : "6",
+    "domain" : "15",
     "attributes" : [ "object" ],
     "id" : "168"
   }, {
     "range" : "140",
-    "domain" : "29",
-    "attributes" : [ "anonymous", "object" ],
+    "domain" : "30",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "169"
   }, {
     "range" : "140",
     "domain" : "98",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "170"
   }, {
     "iri" : "https://w3id.org/pvcollada/nightTare",
@@ -5438,28 +5544,47 @@
       "IRI-based" : "nightTare",
       "en" : "night tare power"
     },
-    "domain" : "10",
+    "domain" : "8",
     "attributes" : [ "datatype" ],
     "id" : "171"
   }, {
     "range" : "140",
-    "domain" : "79",
-    "attributes" : [ "anonymous", "object" ],
+    "domain" : "77",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "173"
   }, {
     "range" : "2",
-    "domain" : "124",
-    "attributes" : [ "anonymous", "object" ],
+    "domain" : "38",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "174"
   }, {
     "range" : "2",
     "domain" : "161",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "175"
+  }, {
+    "iri" : "https://w3id.org/pvcollada/company",
+    "baseIri" : "https://w3id.org/pvcollada",
+    "range" : "177",
+    "annotations" : {
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Name of the company or organisation responsible for the project.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "company",
+      "en" : "company"
+    },
+    "domain" : "36",
+    "attributes" : [ "datatype" ],
+    "id" : "176"
   }, {
     "iri" : "https://w3id.org/pvcollada/rackRow",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "177",
+    "range" : "179",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -5474,50 +5599,31 @@
     },
     "domain" : "86",
     "attributes" : [ "datatype" ],
-    "id" : "176"
-  }, {
-    "iri" : "https://w3id.org/pvcollada/company",
-    "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "179",
-    "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Name of the company or organisation responsible for the project.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "company",
-      "en" : "company"
-    },
-    "domain" : "35",
-    "attributes" : [ "datatype" ],
     "id" : "178"
   }, {
     "range" : "2",
     "domain" : "181",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "180"
   }, {
     "range" : "2",
     "domain" : "121",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "182"
   }, {
     "range" : "2",
-    "domain" : "42",
-    "attributes" : [ "anonymous", "object" ],
+    "domain" : "41",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "183"
   }, {
     "range" : "2",
     "domain" : "140",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "184"
   }, {
     "range" : "2",
     "domain" : "186",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "185"
   }, {
     "iri" : "https://w3id.org/pvcollada/hasEfficiencyStandardType",
@@ -5535,7 +5641,7 @@
       "IRI-based" : "hasEfficiencyStandardType",
       "en" : "has efficiency standard type"
     },
-    "domain" : "10",
+    "domain" : "8",
     "attributes" : [ "object" ],
     "id" : "187"
   }, {
@@ -5554,7 +5660,7 @@
       "IRI-based" : "moduleColumns",
       "en" : "module columns"
     },
-    "domain" : "6",
+    "domain" : "15",
     "attributes" : [ "datatype" ],
     "id" : "188"
   }, {
@@ -5591,7 +5697,7 @@
       "IRI-based" : "vMpp",
       "en" : "voltage at maximum power point at STC"
     },
-    "domain" : "13",
+    "domain" : "11",
     "attributes" : [ "datatype" ],
     "id" : "190"
   }, {
@@ -5629,7 +5735,7 @@
       "IRI-based" : "hasString",
       "en" : "has string"
     },
-    "domain" : "33",
+    "domain" : "34",
     "attributes" : [ "object" ],
     "id" : "194"
   }, {
@@ -5648,7 +5754,7 @@
       "IRI-based" : "hasPostType",
       "en" : "has post type"
     },
-    "domain" : "79",
+    "domain" : "77",
     "attributes" : [ "object" ],
     "id" : "196"
   }, {
@@ -5665,12 +5771,12 @@
       "seeAlso" : [ {
         "identifier" : "seeAlso",
         "language" : "undefined",
-        "value" : "https://cwrusdle.bitbucket.io/mds/NumberOfCellsPerString",
+        "value" : "https://cwrusdle.bitbucket.io/mds/CellNumberPerString",
         "type" : "iri"
       }, {
         "identifier" : "seeAlso",
         "language" : "undefined",
-        "value" : "https://cwrusdle.bitbucket.io/mds/CellNumberPerString",
+        "value" : "https://cwrusdle.bitbucket.io/mds/NumberOfCellsPerString",
         "type" : "iri"
       } ]
     },
@@ -5678,23 +5784,23 @@
       "IRI-based" : "numCellsSeries",
       "en" : "cells in series per string"
     },
-    "domain" : "13",
+    "domain" : "11",
     "attributes" : [ "datatype" ],
     "id" : "197"
   }, {
     "range" : "2",
     "domain" : "127",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "200"
   }, {
     "range" : "2",
     "domain" : "195",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "201"
   }, {
     "range" : "2",
-    "domain" : "37",
-    "attributes" : [ "anonymous", "object" ],
+    "domain" : "124",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "202"
   }, {
     "iri" : "https://w3id.org/pvcollada/moduleDepth",
@@ -5724,9 +5830,28 @@
       "IRI-based" : "moduleDepth",
       "en" : "module depth"
     },
-    "domain" : "13",
+    "domain" : "11",
     "attributes" : [ "datatype" ],
     "id" : "203"
+  }, {
+    "iri" : "https://w3id.org/pvcollada/referencesInverterProduct",
+    "baseIri" : "https://w3id.org/pvcollada",
+    "range" : "8",
+    "annotations" : {
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Links a circuit inverter instance to its product specification.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "referencesInverterProduct",
+      "en" : "references inverter product"
+    },
+    "domain" : "33",
+    "attributes" : [ "object" ],
+    "id" : "205"
   }, {
     "iri" : "https://w3id.org/pvcollada/moduleWidth",
     "baseIri" : "https://w3id.org/pvcollada",
@@ -5755,32 +5880,13 @@
       "IRI-based" : "moduleWidth",
       "en" : "module width"
     },
-    "domain" : "13",
+    "domain" : "11",
     "attributes" : [ "datatype" ],
     "id" : "206"
   }, {
-    "iri" : "https://w3id.org/pvcollada/referencesInverterProduct",
-    "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "10",
-    "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Links a circuit inverter instance to its product specification.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "referencesInverterProduct",
-      "en" : "references inverter product"
-    },
-    "domain" : "32",
-    "attributes" : [ "object" ],
-    "id" : "208"
-  }, {
     "iri" : "https://w3id.org/pvcollada/country",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "210",
+    "range" : "209",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -5793,13 +5899,13 @@
       "IRI-based" : "country",
       "en" : "country"
     },
-    "domain" : "35",
+    "domain" : "36",
     "attributes" : [ "datatype" ],
-    "id" : "209"
+    "id" : "208"
   }, {
     "iri" : "https://w3id.org/pvcollada/systemCapacityAC",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "212",
+    "range" : "211",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -5824,13 +5930,13 @@
       "IRI-based" : "systemCapacityAC",
       "en" : "system AC capacity"
     },
-    "domain" : "35",
+    "domain" : "36",
     "attributes" : [ "datatype" ],
-    "id" : "211"
+    "id" : "210"
   }, {
     "iri" : "https://w3id.org/pvcollada/tilt",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "214",
+    "range" : "213",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -5850,9 +5956,9 @@
       "en" : "rack tilt"
     },
     "minCardinality" : "1",
-    "domain" : "6",
+    "domain" : "15",
     "attributes" : [ "datatype" ],
-    "id" : "213"
+    "id" : "212"
   }, {
     "iri" : "https://w3id.org/pvcollada/nomPower",
     "baseIri" : "https://w3id.org/pvcollada",
@@ -5887,7 +5993,7 @@
       "IRI-based" : "nomPower",
       "en" : "nominal power"
     },
-    "domain" : "13",
+    "domain" : "11",
     "attributes" : [ "datatype" ],
     "id" : "215"
   }, {
@@ -5908,7 +6014,7 @@
     },
     "domain" : "98",
     "attributes" : [ "object" ],
-    "id" : "217"
+    "id" : "218"
   }, {
     "iri" : "https://w3id.org/pvcollada/hasCellArchitecture",
     "baseIri" : "https://w3id.org/pvcollada",
@@ -5925,13 +6031,13 @@
       "IRI-based" : "hasCellArchitecture",
       "en" : "has cell architecture"
     },
-    "domain" : "13",
+    "domain" : "11",
     "attributes" : [ "object" ],
-    "id" : "222"
+    "id" : "221"
   }, {
     "iri" : "https://w3id.org/pvcollada/vMppNom",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "224",
+    "range" : "223",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -5958,11 +6064,11 @@
     },
     "domain" : "104",
     "attributes" : [ "datatype" ],
-    "id" : "223"
+    "id" : "222"
   }, {
     "iri" : "https://w3id.org/pvcollada/referencesCableProduct",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "9",
+    "range" : "7",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -5975,13 +6081,13 @@
       "IRI-based" : "referencesCableProduct",
       "en" : "references cable product"
     },
-    "domain" : "62",
+    "domain" : "64",
     "attributes" : [ "object" ],
-    "id" : "225"
+    "id" : "224"
   }, {
     "iri" : "https://w3id.org/pvcollada/hasTrackerType",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "21",
+    "range" : "20",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -5996,11 +6102,11 @@
     },
     "domain" : "98",
     "attributes" : [ "object" ],
-    "id" : "226"
+    "id" : "225"
   }, {
     "iri" : "https://w3id.org/pvcollada/referencesOptimizerProduct",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "12",
+    "range" : "9",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6015,11 +6121,11 @@
     },
     "domain" : "49",
     "attributes" : [ "object" ],
-    "id" : "232"
+    "id" : "233"
   }, {
     "iri" : "https://w3id.org/pvcollada/systemCapacityDC",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "234",
+    "range" : "235",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6044,13 +6150,13 @@
       "IRI-based" : "systemCapacityDC",
       "en" : "system DC capacity"
     },
-    "domain" : "35",
+    "domain" : "36",
     "attributes" : [ "datatype" ],
-    "id" : "233"
+    "id" : "234"
   }, {
     "iri" : "https://w3id.org/pvcollada/moduleRows",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "205",
+    "range" : "237",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6063,13 +6169,13 @@
       "IRI-based" : "moduleRows",
       "en" : "module rows"
     },
-    "domain" : "6",
+    "domain" : "15",
     "attributes" : [ "datatype" ],
-    "id" : "235"
+    "id" : "236"
   }, {
     "iri" : "https://w3id.org/pvcollada/tCoefIsc",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "237",
+    "range" : "214",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6094,13 +6200,13 @@
       "IRI-based" : "tCoefIsc",
       "en" : "temperature coefficient of short-circuit current"
     },
-    "domain" : "13",
+    "domain" : "11",
     "attributes" : [ "datatype" ],
-    "id" : "236"
+    "id" : "238"
   }, {
     "iri" : "https://w3id.org/pvcollada/jointAngle",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "220",
+    "range" : "232",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6121,11 +6227,11 @@
     },
     "domain" : "70",
     "attributes" : [ "datatype" ],
-    "id" : "240"
+    "id" : "241"
   }, {
     "iri" : "https://w3id.org/pvcollada/inputCount",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "219",
+    "range" : "239",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6140,7 +6246,7 @@
     },
     "domain" : "104",
     "attributes" : [ "datatype" ],
-    "id" : "242"
+    "id" : "243"
   }, {
     "iri" : "https://w3id.org/pvcollada/hasModuleOrientation",
     "baseIri" : "https://w3id.org/pvcollada",
@@ -6157,19 +6263,25 @@
       "IRI-based" : "hasModuleOrientation",
       "en" : "has module orientation"
     },
-    "domain" : "6",
+    "domain" : "15",
     "attributes" : [ "object" ],
     "id" : "244"
   }, {
     "iri" : "https://w3id.org/pvcollada/iSc",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "227",
+    "range" : "226",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
         "language" : "en",
         "value" : "Module short-circuit current at Standard Test Conditions.",
         "type" : "label"
+      } ],
+      "applicableUnit" : [ {
+        "identifier" : "applicableUnit",
+        "language" : "undefined",
+        "value" : "http://qudt.org/vocab/unit/A",
+        "type" : "iri"
       } ],
       "seeAlso" : [ {
         "identifier" : "seeAlso",
@@ -6180,12 +6292,6 @@
         "identifier" : "seeAlso",
         "language" : "undefined",
         "value" : "https://cwrusdle.bitbucket.io/mds/ShortCircuitCurrent",
-        "type" : "iri"
-      } ],
-      "applicableUnit" : [ {
-        "identifier" : "applicableUnit",
-        "language" : "undefined",
-        "value" : "http://qudt.org/vocab/unit/A",
         "type" : "iri"
       } ],
       "scopeNote" : [ {
@@ -6199,13 +6305,13 @@
       "IRI-based" : "iSc",
       "en" : "short-circuit current at STC"
     },
-    "domain" : "13",
+    "domain" : "11",
     "attributes" : [ "datatype" ],
     "id" : "245"
   }, {
     "iri" : "https://w3id.org/pvcollada/ironLoss",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "221",
+    "range" : "247",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6230,32 +6336,13 @@
       "IRI-based" : "ironLoss",
       "en" : "iron core loss"
     },
-    "domain" : "15",
+    "domain" : "13",
     "attributes" : [ "datatype" ],
     "id" : "246"
   }, {
-    "iri" : "https://w3id.org/pvcollada/numCellsLength",
-    "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "248",
-    "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Number of cells arranged along the length dimension.",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "numCellsLength",
-      "en" : "number of cells in length"
-    },
-    "domain" : "13",
-    "attributes" : [ "datatype" ],
-    "id" : "247"
-  }, {
     "iri" : "https://w3id.org/pvcollada/hasCellMaterial",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "37",
+    "range" : "38",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6268,13 +6355,32 @@
       "IRI-based" : "hasCellMaterial",
       "en" : "has cell material"
     },
-    "domain" : "13",
+    "domain" : "11",
     "attributes" : [ "object" ],
+    "id" : "248"
+  }, {
+    "iri" : "https://w3id.org/pvcollada/numCellsLength",
+    "baseIri" : "https://w3id.org/pvcollada",
+    "range" : "242",
+    "annotations" : {
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Number of cells arranged along the length dimension.",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "numCellsLength",
+      "en" : "number of cells in length"
+    },
+    "domain" : "11",
+    "attributes" : [ "datatype" ],
     "id" : "249"
   }, {
     "iri" : "https://w3id.org/pvcollada/iMaxDC",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "229",
+    "range" : "251",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6299,13 +6405,13 @@
       "IRI-based" : "iMaxDC",
       "en" : "maximum DC current"
     },
-    "domain" : "10",
+    "domain" : "8",
     "attributes" : [ "datatype" ],
     "id" : "250"
   }, {
     "iri" : "https://w3id.org/pvcollada/mpptCount",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "252",
+    "range" : "254",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6318,13 +6424,13 @@
       "IRI-based" : "mpptCount",
       "en" : "MPPT count"
     },
-    "domain" : "10",
+    "domain" : "8",
     "attributes" : [ "datatype" ],
     "id" : "253"
   }, {
     "iri" : "https://w3id.org/pvcollada/timezoneOffset",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "256",
+    "range" : "252",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6343,13 +6449,13 @@
       "IRI-based" : "timezoneOffset",
       "en" : "timezone offset"
     },
-    "domain" : "35",
+    "domain" : "36",
     "attributes" : [ "datatype" ],
-    "id" : "255"
+    "id" : "256"
   }, {
     "iri" : "https://w3id.org/pvcollada/tCoefVoc",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "258",
+    "range" : "228",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6374,13 +6480,13 @@
       "IRI-based" : "tCoefVoc",
       "en" : "temperature coefficient of open-circuit voltage"
     },
-    "domain" : "13",
+    "domain" : "11",
     "attributes" : [ "datatype" ],
     "id" : "257"
   }, {
     "iri" : "https://w3id.org/pvcollada/hasCableToParent",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "62",
+    "range" : "64",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6399,7 +6505,7 @@
   }, {
     "iri" : "https://w3id.org/pvcollada/stringCount",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "263",
+    "range" : "264",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6412,13 +6518,13 @@
       "IRI-based" : "stringCount",
       "en" : "string count"
     },
-    "domain" : "35",
+    "domain" : "36",
     "attributes" : [ "datatype" ],
-    "id" : "262"
+    "id" : "263"
   }, {
     "iri" : "https://w3id.org/pvcollada/copperLoss",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "266",
+    "range" : "231",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6443,13 +6549,13 @@
       "IRI-based" : "copperLoss",
       "en" : "winding resistance (copper loss)"
     },
-    "domain" : "15",
+    "domain" : "13",
     "attributes" : [ "datatype" ],
-    "id" : "265"
+    "id" : "266"
   }, {
     "iri" : "https://w3id.org/pvcollada/postDepth",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "241",
+    "range" : "217",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6462,13 +6568,13 @@
       "IRI-based" : "postDepth",
       "en" : "post underground depth"
     },
-    "domain" : "79",
+    "domain" : "77",
     "attributes" : [ "datatype" ],
     "id" : "267"
   }, {
     "iri" : "https://w3id.org/pvcollada/interconnectionLimit",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "218",
+    "range" : "262",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6493,13 +6599,13 @@
       "IRI-based" : "interconnectionLimit",
       "en" : "interconnection limit"
     },
-    "domain" : "35",
+    "domain" : "36",
     "attributes" : [ "datatype" ],
     "id" : "268"
   }, {
     "iri" : "https://w3id.org/pvcollada/rackOffset",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "231",
+    "range" : "265",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6512,13 +6618,13 @@
       "IRI-based" : "rackOffset",
       "en" : "rack offset"
     },
-    "domain" : "6",
+    "domain" : "15",
     "attributes" : [ "datatype" ],
     "id" : "269"
   }, {
     "iri" : "https://w3id.org/pvcollada/vMppMin",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "272",
+    "range" : "230",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6545,11 +6651,11 @@
     },
     "domain" : "104",
     "attributes" : [ "datatype" ],
-    "id" : "271"
+    "id" : "270"
   }, {
     "iri" : "https://w3id.org/pvcollada/rowSpacing",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "273",
+    "range" : "219",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6562,38 +6668,38 @@
       "IRI-based" : "rowSpacing",
       "en" : "row spacing"
     },
-    "domain" : "6",
+    "domain" : "15",
     "attributes" : [ "datatype" ],
-    "id" : "274"
+    "id" : "271"
   }, {
     "range" : "130",
-    "domain" : "10",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "275"
+    "domain" : "8",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "272"
   }, {
-    "range" : "1",
-    "domain" : "15",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "276"
+    "range" : "5",
+    "domain" : "13",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "273"
   }, {
-    "range" : "6",
+    "range" : "15",
     "domain" : "199",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "277"
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "274"
   }, {
     "range" : "146",
-    "domain" : "35",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "278"
+    "domain" : "36",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "275"
   }, {
-    "range" : "1",
-    "domain" : "12",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "279"
+    "range" : "5",
+    "domain" : "10",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "276"
   }, {
     "iri" : "https://w3id.org/pvcollada/referencesModule",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "13",
+    "range" : "11",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6606,13 +6712,13 @@
       "IRI-based" : "referencesModule",
       "en" : "references module"
     },
-    "domain" : "6",
+    "domain" : "15",
     "attributes" : [ "object" ],
-    "id" : "280"
+    "id" : "277"
   }, {
     "iri" : "https://w3id.org/pvcollada/timezone",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "261",
+    "range" : "279",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6625,19 +6731,19 @@
       "IRI-based" : "timezone",
       "en" : "timezone"
     },
-    "domain" : "35",
+    "domain" : "36",
     "attributes" : [ "datatype" ],
+    "id" : "278"
+  }, {
+    "range" : "5",
+    "domain" : "12",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "280"
+  }, {
+    "range" : "5",
+    "domain" : "11",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "281"
-  }, {
-    "range" : "1",
-    "domain" : "14",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "282"
-  }, {
-    "range" : "1",
-    "domain" : "13",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "283"
   }, {
     "iri" : "https://w3id.org/pvcollada/hasDCCombinerInput",
     "baseIri" : "https://w3id.org/pvcollada",
@@ -6654,9 +6760,9 @@
       "IRI-based" : "hasDCCombinerInput",
       "en" : "has DC combiner input"
     },
-    "domain" : "33",
+    "domain" : "34",
     "attributes" : [ "object" ],
-    "id" : "284"
+    "id" : "283"
   }, {
     "iri" : "https://w3id.org/pvcollada/hasDriveType",
     "baseIri" : "https://w3id.org/pvcollada",
@@ -6675,11 +6781,11 @@
     },
     "domain" : "98",
     "attributes" : [ "object" ],
-    "id" : "286"
+    "id" : "285"
   }, {
     "iri" : "https://w3id.org/pvcollada/slope",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "270",
+    "range" : "287",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6698,13 +6804,13 @@
       "IRI-based" : "slope",
       "en" : "rack slope"
     },
-    "domain" : "6",
+    "domain" : "15",
     "attributes" : [ "datatype" ],
-    "id" : "287"
+    "id" : "286"
   }, {
     "iri" : "https://w3id.org/pvcollada/nomPowerDC",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "251",
+    "range" : "220",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6729,13 +6835,13 @@
       "IRI-based" : "nomPowerDC",
       "en" : "nominal DC power"
     },
-    "domain" : "10",
+    "domain" : "8",
     "attributes" : [ "datatype" ],
     "id" : "288"
   }, {
     "iri" : "https://w3id.org/pvcollada/columnSpacing",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "285",
+    "range" : "240",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6748,32 +6854,32 @@
       "IRI-based" : "columnSpacing",
       "en" : "column spacing"
     },
-    "domain" : "6",
+    "domain" : "15",
     "attributes" : [ "datatype" ],
     "id" : "289"
   }, {
-    "iri" : "https://w3id.org/pvcollada/nightDisconnect",
+    "iri" : "https://w3id.org/pvcollada/hasPowerType",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "254",
+    "range" : "26",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
         "language" : "en",
-        "value" : "True if the transformer automatically disconnects from the grid at night.",
+        "value" : "Associates a cable with its power type (AC or DC).",
         "type" : "label"
       } ]
     },
     "label" : {
-      "IRI-based" : "nightDisconnect",
-      "en" : "night disconnect"
+      "IRI-based" : "hasPowerType",
+      "en" : "has power type"
     },
-    "domain" : "15",
-    "attributes" : [ "datatype" ],
+    "domain" : "7",
+    "attributes" : [ "object" ],
     "id" : "290"
   }, {
     "iri" : "https://w3id.org/pvcollada/referencesDCCombinerProduct",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "11",
+    "range" : "10",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6790,33 +6896,33 @@
     "attributes" : [ "object" ],
     "id" : "291"
   }, {
-    "iri" : "https://w3id.org/pvcollada/hasPowerType",
+    "iri" : "https://w3id.org/pvcollada/nightDisconnect",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "25",
+    "range" : "255",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
         "language" : "en",
-        "value" : "Associates a cable with its power type (AC or DC).",
+        "value" : "True if the transformer automatically disconnects from the grid at night.",
         "type" : "label"
       } ]
     },
     "label" : {
-      "IRI-based" : "hasPowerType",
-      "en" : "has power type"
+      "IRI-based" : "nightDisconnect",
+      "en" : "night disconnect"
     },
-    "domain" : "9",
-    "attributes" : [ "object" ],
+    "domain" : "13",
+    "attributes" : [ "datatype" ],
     "id" : "292"
   }, {
     "range" : "68",
     "domain" : "199",
-    "attributes" : [ "anonymous", "object" ],
+    "attributes" : [ "object", "anonymous" ],
     "id" : "293"
   }, {
     "iri" : "https://w3id.org/pvcollada/referencesACCombinerProduct",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "14",
+    "range" : "12",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6829,13 +6935,13 @@
       "IRI-based" : "referencesACCombinerProduct",
       "en" : "references AC combiner product"
     },
-    "domain" : "57",
+    "domain" : "58",
     "attributes" : [ "object" ],
     "id" : "294"
   }, {
     "iri" : "https://w3id.org/pvcollada/vIn",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "296",
+    "range" : "258",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6860,33 +6966,33 @@
       "IRI-based" : "vIn",
       "en" : "nominal input voltage"
     },
-    "domain" : "15",
+    "domain" : "13",
     "attributes" : [ "datatype" ],
     "id" : "295"
   }, {
-    "range" : "1",
-    "domain" : "9",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "5",
+    "domain" : "7",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "296"
+  }, {
+    "range" : "5",
+    "domain" : "6",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "297"
   }, {
-    "range" : "1",
-    "domain" : "8",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "5",
+    "domain" : "9",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "298"
   }, {
-    "range" : "1",
-    "domain" : "11",
-    "attributes" : [ "anonymous", "object" ],
+    "range" : "5",
+    "domain" : "8",
+    "attributes" : [ "object", "anonymous" ],
     "id" : "299"
-  }, {
-    "range" : "1",
-    "domain" : "10",
-    "attributes" : [ "anonymous", "object" ],
-    "id" : "300"
   }, {
     "iri" : "https://w3id.org/pvcollada/iMpp",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "228",
+    "range" : "301",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6894,21 +7000,21 @@
         "value" : "Module current at the maximum power point under STC.",
         "type" : "label"
       } ],
-      "seeAlso" : [ {
-        "identifier" : "seeAlso",
-        "language" : "undefined",
-        "value" : "https://cwrusdle.bitbucket.io/mds/NameplateCurrentAtMaximumPower",
-        "type" : "iri"
-      }, {
-        "identifier" : "seeAlso",
-        "language" : "undefined",
-        "value" : "https://cwrusdle.bitbucket.io/mds/CurrentAtMaximumPower",
-        "type" : "iri"
-      } ],
       "applicableUnit" : [ {
         "identifier" : "applicableUnit",
         "language" : "undefined",
         "value" : "http://qudt.org/vocab/unit/A",
+        "type" : "iri"
+      } ],
+      "seeAlso" : [ {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://cwrusdle.bitbucket.io/mds/CurrentAtMaximumPower",
+        "type" : "iri"
+      }, {
+        "identifier" : "seeAlso",
+        "language" : "undefined",
+        "value" : "https://cwrusdle.bitbucket.io/mds/NameplateCurrentAtMaximumPower",
         "type" : "iri"
       } ],
       "scopeNote" : [ {
@@ -6922,13 +7028,13 @@
       "IRI-based" : "iMpp",
       "en" : "current at maximum power point at STC"
     },
-    "domain" : "13",
+    "domain" : "11",
     "attributes" : [ "datatype" ],
-    "id" : "301"
+    "id" : "300"
   }, {
     "iri" : "https://w3id.org/pvcollada/drawing",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "230",
+    "range" : "284",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6941,13 +7047,13 @@
       "IRI-based" : "drawing",
       "en" : "drawing reference"
     },
-    "domain" : "35",
+    "domain" : "36",
     "attributes" : [ "datatype" ],
-    "id" : "302"
+    "id" : "303"
   }, {
     "iri" : "https://w3id.org/pvcollada/numConductors",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "239",
+    "range" : "282",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6960,13 +7066,13 @@
       "IRI-based" : "numConductors",
       "en" : "number of conductors"
     },
-    "domain" : "9",
+    "domain" : "7",
     "attributes" : [ "datatype" ],
-    "id" : "303"
+    "id" : "304"
   }, {
     "iri" : "https://w3id.org/pvcollada/tCoefPower",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "264",
+    "range" : "302",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -6991,26 +7097,7 @@
       "IRI-based" : "tCoefPower",
       "en" : "temperature coefficient of power"
     },
-    "domain" : "13",
-    "attributes" : [ "datatype" ],
-    "id" : "304"
-  }, {
-    "iri" : "https://w3id.org/pvcollada/positionInString",
-    "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "243",
-    "annotations" : {
-      "definition" : [ {
-        "identifier" : "definition",
-        "language" : "en",
-        "value" : "Sequential index of this module within its series string (1-based).",
-        "type" : "label"
-      } ]
-    },
-    "label" : {
-      "IRI-based" : "positionInString",
-      "en" : "position in string"
-    },
-    "domain" : "86",
+    "domain" : "11",
     "attributes" : [ "datatype" ],
     "id" : "305"
   }, {
@@ -7029,13 +7116,32 @@
       "IRI-based" : "hasModuleLayout",
       "en" : "has module layout"
     },
-    "domain" : "64",
+    "domain" : "62",
     "attributes" : [ "object" ],
     "id" : "306"
   }, {
+    "iri" : "https://w3id.org/pvcollada/positionInString",
+    "baseIri" : "https://w3id.org/pvcollada",
+    "range" : "227",
+    "annotations" : {
+      "definition" : [ {
+        "identifier" : "definition",
+        "language" : "en",
+        "value" : "Sequential index of this module within its series string (1-based).",
+        "type" : "label"
+      } ]
+    },
+    "label" : {
+      "IRI-based" : "positionInString",
+      "en" : "position in string"
+    },
+    "domain" : "86",
+    "attributes" : [ "datatype" ],
+    "id" : "307"
+  }, {
     "iri" : "https://w3id.org/pvcollada/postDiameter",
     "baseIri" : "https://w3id.org/pvcollada",
-    "range" : "238",
+    "range" : "261",
     "annotations" : {
       "definition" : [ {
         "identifier" : "definition",
@@ -7048,8 +7154,8 @@
       "IRI-based" : "postDiameter",
       "en" : "post diameter"
     },
-    "domain" : "79",
+    "domain" : "77",
     "attributes" : [ "datatype" ],
-    "id" : "307"
+    "id" : "308"
   } ]
 }
